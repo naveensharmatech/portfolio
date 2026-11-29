@@ -294,7 +294,7 @@ export default function App() {
     <div id="top" className="min-h-screen bg-canvas text-ink selection:bg-[#c5f16b] selection:text-[#172321]">
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-surface focus:p-4">Skip to content</a>
       <header onKeyDown={event => { if (event.key === "Escape") { if (menuOpen) { closeMobileMenu(); mobileMenuButtonRef.current?.focus(); } else if (expertiseOpen) { setExpertiseOpen(false); expertiseButtonRef.current?.focus(); } } }} className="site-header sticky top-0 z-50 bg-canvas/95 pt-[env(safe-area-inset-top)] backdrop-blur">
-        <div className="header-frame mx-auto flex h-[76px] max-w-7xl items-center justify-between px-4 md:px-6">
+        <div className="header-frame portfolio-frame flex h-[76px] items-center justify-between">
           <a href="#top" className="brand-link flex items-center gap-3" aria-label="Naveen Sharma home">
             <img src="/favicon.png" alt="Naveen Sharma" width="40" height="40" className="h-10 w-10 rounded-full object-cover" />
             <span className="text-sm font-semibold tracking-tight">Naveen Sharma</span>
@@ -341,7 +341,7 @@ export default function App() {
       </header>
 
       <main id="main-content" tabIndex={-1}>
-        <section aria-labelledby="hero-title" className="mx-auto grid max-w-7xl gap-10 px-5 pb-20 pt-14 md:px-10 md:py-24 lg:grid-cols-[1.15fr_.85fr] lg:items-center lg:gap-14">
+        <section aria-labelledby="hero-title" className="portfolio-frame grid gap-10 pb-20 pt-14 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,.85fr)] lg:items-center lg:gap-14">
           <div className="min-w-0">
             <p className="mb-7 max-w-2xl text-sm font-semibold leading-6 text-[#52615c]">AI Automation &amp; Integration Engineer <span aria-hidden="true">|</span> SaaS Implementation Specialist <span aria-hidden="true">|</span> Workflow Automation</p>
             <h1 id="hero-title" className="hero-image-title">Turning Curiosity Into <span>Practical AI Solutions.</span></h1>
@@ -361,8 +361,8 @@ export default function App() {
             </section>
 
           </div>
-          <figure className="mx-auto w-full max-w-xl overflow-hidden rounded-[2rem] border border-[#172321]/10 bg-white">
-            <img src="/images/naveen-ai-builder.jpeg" alt="Illustration of Naveen connecting an inquiry, AI processing, routing and a CRM, surrounded by workflow and SaaS tools." width="1254" height="1254" fetchPriority="high" className="aspect-square w-full object-contain"/>
+          <figure className="mx-auto w-full max-w-3xl overflow-hidden rounded-[2rem] border border-[#172321]/10 bg-white">
+            <img src="/images/naveen-ai-builder-480.webp" srcSet="/images/naveen-ai-builder-480.webp 480w, /images/naveen-ai-builder-768.webp 768w, /images/naveen-ai-builder-1254.webp 1254w" sizes="(min-width: 1850px) 768px, (min-width: 1024px) 40vw, (min-width: 840px) 768px, calc(100vw - 40px)" alt="Illustration of Naveen connecting an inquiry, AI processing, routing and a CRM, surrounded by workflow and SaaS tools." width="1254" height="1254" fetchPriority="high" className="aspect-square w-full object-contain"/>
             <figcaption className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
               <div className="flex items-center gap-3"><img src="/profile-canva.png" alt="Naveen Sharma" width="40" height="40" className="h-10 w-10 rounded-full object-cover"/><div><p className="text-sm font-semibold">Ideas. Systems. Possibilities.</p></div></div>
               <a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold">Opility <ArrowUpRight size={15}/></a>
@@ -370,9 +370,9 @@ export default function App() {
           </figure>
         </section>
 
-        <section id="projects" tabIndex={-1} className="mx-auto max-w-7xl px-5 py-16 md:px-10 md:py-32">
+        <section id="projects" tabIndex={-1} className="portfolio-frame py-16 md:py-32">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6"><div><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Selected work</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Projects you can inspect.</h2></div><p className="max-w-md text-sm leading-6 text-[#52615c]">Public builds and published products. Client work is described at a high level to respect privacy.</p><a href="#workflow-references" className="inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">Explore workflow gallery <ArrowDown size={16}/></a></div>
-          <div className="grid gap-4">{projects.map(project => <article key={project.number} className="grid gap-5 rounded-3xl border border-ink/10 bg-surface p-6 transition motion-safe:hover:-translate-y-0.5 hover:shadow-lg md:grid-cols-[70px_minmax(0,1fr)_auto] md:items-center md:p-8"><span className="text-sm font-semibold text-subtle">{project.number}</span><div><p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">{project.type}</p><h3 className="mt-2 text-2xl font-semibold">{project.title}</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{project.description}</p><div className="mt-4 flex flex-wrap gap-2">{project.stack.map(item => <span key={item} className="rounded-full bg-soft px-3 py-1 text-xs text-muted">{item}</span>)}</div></div><div className="flex flex-wrap gap-4 md:flex-col">{project.workflowHref && <a href={project.workflowHref} aria-label={`Inspect workflow: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">Inspect workflow <ArrowDown size={16}/></a>}<a href={project.href} target="_blank" rel="noreferrer" aria-label={`${project.linkLabel}: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">{project.linkLabel} <ArrowUpRight size={16}/></a></div></article>)}</div>
+          <div className="grid gap-4 min-[1600px]:grid-cols-2">{projects.map(project => <article key={project.number} className="grid gap-5 rounded-3xl border border-ink/10 bg-surface p-6 transition motion-safe:hover:-translate-y-0.5 hover:shadow-lg md:grid-cols-[70px_minmax(0,1fr)_auto] md:items-center md:p-8"><span className="text-sm font-semibold text-subtle">{project.number}</span><div><p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">{project.type}</p><h3 className="mt-2 text-2xl font-semibold">{project.title}</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{project.description}</p><div className="mt-4 flex flex-wrap gap-2">{project.stack.map(item => <span key={item} className="rounded-full bg-soft px-3 py-1 text-xs text-muted">{item}</span>)}</div></div><div className="flex flex-wrap gap-4 md:flex-col">{project.workflowHref && <a href={project.workflowHref} aria-label={`Inspect workflow: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">Inspect workflow <ArrowDown size={16}/></a>}<a href={project.href} target="_blank" rel="noreferrer" aria-label={`${project.linkLabel}: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">{project.linkLabel} <ArrowUpRight size={16}/></a></div></article>)}</div>
           <section id="make-scenario-evidence" className="mt-8 space-y-5 rounded-3xl border border-ink/10 bg-surface p-6" aria-labelledby="make-scenario-evidence-title">
   <h3 id="make-scenario-evidence-title">Make Workflow Blueprint &amp; Verified Execution Results</h3>
   <p className="text-sm leading-6 text-muted">Original Make.com workflow configuration and independently verified execution data. The blueprint establishes the module design; the execution record verifies the JSON transformation.</p>
@@ -401,7 +401,7 @@ seat_count: 25`}</pre>
         </section>
 
         <section id="experience" tabIndex={-1} className="border-y border-ink/10 bg-surface py-16 sm:py-20">
-          <div className="mx-auto max-w-7xl px-5 md:px-10">
+          <div className="portfolio-frame">
             <p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Experience</p>
             <h2 className="mt-4 text-4xl font-semibold tracking-tight">Grounded in delivery.</h2>
             <div className="mt-10 grid gap-5 lg:grid-cols-3">
@@ -414,7 +414,7 @@ seat_count: 25`}</pre>
           </div>
         </section>
 
-        <section id="tools" tabIndex={-1} className="mx-auto max-w-7xl px-5 py-16 md:py-24 md:px-10">
+        <section id="tools" tabIndex={-1} className="portfolio-frame py-16 md:py-24">
           <div className="mb-10"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Tools & Platforms</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">The stack behind the work.</h2></div>
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5" aria-label="Tools and platforms I use">
             {tools.map(tool => <li key={tool.name} className="flex min-h-[136px] flex-col items-center justify-center gap-4 rounded-2xl border border-[#172321]/10 bg-white px-3 py-5 text-center">
@@ -425,18 +425,18 @@ seat_count: 25`}</pre>
           <section aria-labelledby="platform-concepts-title" className="mt-8 overflow-hidden rounded-3xl border border-[#172321]/10 bg-white p-5 md:p-7">
             <h3 id="platform-concepts-title" className="text-xl font-semibold">Zapier, n8n &amp; Make — visual concepts</h3>
             <figure className="mt-6">
-              <a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" aria-label="Open automation platform comparison at full size"><img src="/images/automation-platform-concepts.png" alt="Visual comparison of a Zapier Zap with triggers, paths and steps; an n8n workflow with nodes; and a Make scenario with modules and a router." width="2000" height="938" loading="lazy" className="h-auto w-full rounded-xl"/></a>
+              <a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" aria-label="Open automation platform comparison at full size"><img src="/images/automation-platform-concepts-640.webp" srcSet="/images/automation-platform-concepts-640.webp 640w, /images/automation-platform-concepts-1200.webp 1200w, /images/automation-platform-concepts-2000.webp 2000w" sizes="(min-width: 2100px) 2000px, 94vw" alt="Visual comparison of a Zapier Zap with triggers, paths and steps; an n8n workflow with nodes; and a Make scenario with modules and a router." width="2000" height="938" loading="lazy" className="h-auto w-full rounded-xl"/></a>
               <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="text-sm text-[#52615c]">A visual reference for the platforms I’m building with and learning.</p><a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" className="text-sm font-semibold underline underline-offset-4">View full-size comparison <ArrowUpRight size={14} className="inline"/></a></figcaption>
             </figure>
           </section>
         </section>
 
         <section id="capabilities" tabIndex={-1} className="bg-[#172321] py-16 text-white md:py-28">
-          <div className="mx-auto max-w-7xl px-5 md:px-10"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#c5f16b]">Capabilities</p><div className="mt-5 grid gap-12 md:grid-cols-[.65fr_1.35fr]"><div><h2 className="text-4xl font-semibold tracking-[-.04em]">Practical systems.<br/>Clear outcomes.</h2><img src="/images/connected-systems.jpeg" alt="" aria-hidden="true" width="1536" height="596" loading="lazy" className="mt-8 h-auto w-full rounded-2xl border border-white/10"/></div><div className="grid gap-x-10 gap-y-9 sm:grid-cols-2">{capabilities.map(({icon: Icon,title,text,source,skills}) => <article key={title} className="border-t border-white/20 pt-5"><Icon className="text-[#c5f16b]" size={22}/><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-white/65">{text}</p><ul className="mt-4 flex flex-wrap gap-2" aria-label={`${title} skills`}>{skills.map(skill => <li key={skill} className="rounded-full border border-white/20 px-3 py-1.5 text-xs leading-5 text-white/90">{skill}</li>)}</ul><p className="mt-4 text-xs leading-5 text-[#c5f16b]">{source}</p></article>)}</div></div></div>
-          <div className="mx-auto max-w-7xl px-5 md:px-10"><Approach /></div>
+          <div className="portfolio-frame"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#c5f16b]">Capabilities</p><div className="mt-5 grid gap-12 md:grid-cols-[.65fr_1.35fr]"><div><h2 className="text-4xl font-semibold tracking-[-.04em]">Practical systems.<br/>Clear outcomes.</h2><img src="/images/connected-systems-768.webp" srcSet="/images/connected-systems-768.webp 768w, /images/connected-systems-1536.webp 1536w" sizes="(min-width: 1024px) 36vw, 94vw" alt="" aria-hidden="true" width="1536" height="596" loading="lazy" className="mt-8 h-auto w-full rounded-2xl border border-white/10"/></div><div className="grid gap-x-10 gap-y-9 sm:grid-cols-2">{capabilities.map(({icon: Icon,title,text,source,skills}) => <article key={title} className="border-t border-white/20 pt-5"><Icon className="text-[#c5f16b]" size={22}/><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-white/65">{text}</p><ul className="mt-4 flex flex-wrap gap-2" aria-label={`${title} skills`}>{skills.map(skill => <li key={skill} className="rounded-full border border-white/20 px-3 py-1.5 text-xs leading-5 text-white/90">{skill}</li>)}</ul><p className="mt-4 text-xs leading-5 text-[#c5f16b]">{source}</p></article>)}</div></div></div>
+          <div className="portfolio-frame"><Approach /></div>
         </section>
 
-        <section id="qualifications" tabIndex={-1} className="mx-auto max-w-7xl px-5 py-16 md:px-10 md:py-28">
+        <section id="qualifications" tabIndex={-1} className="portfolio-frame py-16 md:py-28">
           <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Learning through practice.</h2></div>
           <div className="grid gap-5 md:grid-cols-3">
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
@@ -452,11 +452,11 @@ seat_count: 25`}</pre>
           </div>
         </section>
 
-        <section id="about" tabIndex={-1} aria-labelledby="about-title" className="mx-auto max-w-7xl px-5 py-16 md:px-10 md:py-28">
+        <section id="about" tabIndex={-1} aria-labelledby="about-title" className="portfolio-frame py-16 md:py-28">
           <p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">The story behind the work</p>
           <div className="mt-8 grid items-start gap-10 lg:grid-cols-[.75fr_1.25fr] lg:gap-16">
-            <figure className="mx-auto w-full max-w-xl overflow-hidden rounded-[2rem] border border-[#172321]/10 bg-white lg:sticky lg:top-28">
-              <img src="/images/naveen-people-and-systems.jpeg" alt="Illustration of Naveen planning a workflow that connects a form, data mapping, integration and a usable screen." width="1254" height="1254" loading="lazy" className="aspect-square w-full object-contain"/>
+            <figure className="mx-auto w-full max-w-3xl overflow-hidden rounded-[2rem] border border-[#172321]/10 bg-white lg:sticky lg:top-28">
+              <img src="/images/naveen-people-and-systems-480.webp" srcSet="/images/naveen-people-and-systems-480.webp 480w, /images/naveen-people-and-systems-768.webp 768w, /images/naveen-people-and-systems-1254.webp 1254w" sizes="(min-width: 1950px) 768px, (min-width: 1024px) 38vw, (min-width: 840px) 768px, calc(100vw - 40px)" alt="Illustration of Naveen planning a workflow that connects a form, data mapping, integration and a usable screen." width="1254" height="1254" loading="lazy" className="aspect-square w-full object-contain"/>
               <figcaption className="px-5 py-4"><p className="font-semibold">Make it work for people.</p></figcaption>
             </figure>
             <div className="min-w-0">
@@ -487,10 +487,10 @@ seat_count: 25`}</pre>
           </div>
         </section>
 
-        <section id="contact" tabIndex={-1} className="bg-[#c5f16b] px-5 py-16 text-slate-900 md:px-10 md:py-20"><div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 lg:flex-row lg:items-end"><div><p className="text-xs font-semibold uppercase tracking-[.22em]">Next step</p><h2 className="mt-4 max-w-2xl text-clamp-h2 font-semibold tracking-[-.04em] md:text-6xl">Have a role or workflow to discuss?</h2><p className="mt-5 max-w-xl text-sm leading-6">Open to remote roles that can hire in Israel, suitable local hybrid roles, B2B contracts and freelance projects.</p><a href="mailto:contact@naveensharma.net" className="mt-3 inline-flex break-all font-semibold underline underline-offset-4">contact@naveensharma.net</a></div><div className="flex flex-col items-start gap-3"><a href="mailto:contact@naveensharma.net" className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Get in touch <ArrowRight size={17}/></a><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#172321]/30 px-5 py-3 text-sm font-bold">Explore Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></div></section>
+        <section id="contact" tabIndex={-1} className="bg-[#c5f16b] py-16 text-slate-900 md:py-20"><div className="portfolio-frame flex flex-col justify-between gap-8 lg:flex-row lg:items-end"><div><p className="text-xs font-semibold uppercase tracking-[.22em]">Next step</p><h2 className="mt-4 max-w-2xl text-clamp-h2 font-semibold tracking-[-.04em] md:text-6xl">Have a role or workflow to discuss?</h2><p className="mt-5 max-w-xl text-sm leading-6">Open to remote roles that can hire in Israel, suitable local hybrid roles, B2B contracts and freelance projects.</p><a href="mailto:contact@naveensharma.net" className="mt-3 inline-flex break-all font-semibold underline underline-offset-4">contact@naveensharma.net</a></div><div className="flex flex-col items-start gap-3"><a href="mailto:contact@naveensharma.net" className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Get in touch <ArrowRight size={17}/></a><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#172321]/30 px-5 py-3 text-sm font-bold">Explore Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></div></section>
       </main>
       <EllaChat />
-      <footer className="portfolio-footer bg-[#172321] px-5 pt-7 text-sm text-white/75 md:px-10"><div className="mx-auto flex max-w-7xl flex-col items-start gap-4"><span>© {new Date().getFullYear()} Naveen Sharma</span><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 font-bold text-[#c5f16b] hover:bg-white/10">Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></footer>
+      <footer className="portfolio-footer bg-[#172321] pt-7 text-sm text-white/75"><div className="portfolio-frame flex flex-col items-start gap-4"><span>© {new Date().getFullYear()} Naveen Sharma</span><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 font-bold text-[#c5f16b] hover:bg-white/10">Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></footer>
     </div>
   );
 }

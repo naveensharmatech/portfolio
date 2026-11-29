@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-const widths = [320,375,390,430,640,768,1024,1280,1920,2560,3840];
+const widths = [320,375,390,430,640,768,1024,1280,1366,1600,1920,2560,3840];
 for (const colorScheme of ['light','dark']) {
   for (const width of widths) {
     test(`${colorScheme} layout ${width}px`, async ({page}) => {
@@ -8,6 +8,13 @@ for (const colorScheme of ['light','dark']) {
       await page.setViewportSize({width,height:900});await page.emulateMedia({colorScheme});
       await page.goto('/');await expect(page.locator('#hero-title')).toBeVisible();
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      if (width >= 1024) {
+        const contentWidth = await page.locator('#projects').evaluate(section => {
+          const styles = getComputedStyle(section);
+          return section.clientWidth - parseFloat(styles.paddingLeft) - parseFloat(styles.paddingRight);
+        });
+        expect(contentWidth).toBeGreaterThanOrEqual(width * 0.93);
+      }
       const small=await page.locator('a,button,summary').evaluateAll(elements=>elements.filter(e=>{
         const r=e.getBoundingClientRect(),s=getComputedStyle(e);
         return r.width && r.height && s.visibility!=='hidden' && !e.classList.contains('sr-only') && (r.width<43.9||r.height<43.9);
