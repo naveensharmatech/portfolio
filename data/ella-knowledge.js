@@ -1,4 +1,4 @@
-// Public site knowledge snapshot, 5 November 2026. Refresh when site facts change.
+// Public site knowledge snapshot, 30 November 2026. Refresh when site facts change.
 export const ELLA_IDENTITY = "Naveen Sharma’s Personal Assistant";
 export const ELLA_KNOWLEDGE = [
 {
@@ -18,14 +18,14 @@ export const ELLA_KNOWLEDGE = [
     "story",
     "background",
     "passion",
-    "engineer",
-    "engineering",
+    "technology",
+    "building",
     "dream",
     "about",
     "why",
     "curiosity"
   ],
-  "text": "Naveen has long wanted to become an engineer: to understand technology, solve problems and build useful things. His passion predates AI; in 2012 he opened a S.I.V.T. computer-training franchise centre and managed its operations and technical needs. Traditional programming was not the route that suited him; no-code tools and AI assistance now give him a practical way to pursue his engineering ambition. He contributes ideas, requirements, design choices, configuration, troubleshooting and persistence; AI assists with code. Do not imply an engineering degree or independent expert programming. People around him call him mini Google because he enjoys researching and finding answers. Opility represents a new chapter in creating his own venture. Public story: https://naveensharma.net/#about"
+  "text": "Naveen has long been interested in understanding technology, solving problems and building useful tools. In 2012 he opened a S.I.V.T. computer-training franchise centre and managed its operations and technical needs. Today he uses no-code tools and AI assistance to turn requirements and design choices into working projects. Public story: https://naveensharma.net/#about"
 },
 {
   "keywords": [
@@ -44,7 +44,7 @@ export const ELLA_KNOWLEDGE = [
     "airtable",
     "postman"
   ],
-  "text": "Naveen builds with no-code tools and AI assistance. His portfolio and Opility websites were created with help from Claude, ChatGPT/Codex and Gemini, with Antigravity used later. He is learning WhatsApp chatbot building and expanding agent/app development through experiments. He has developed Zapier skills and is growing capabilities with Make, n8n, HubSpot, Salesforce, Airtable and Postman. Ongoing learning includes Microsoft Learn, Google Skills, OpenAI Academy, Anthropic Academy and other listed platforms. Some experiments are unfinished; do not invent working deployments or label every listed platform expert-level. Courses remain in Qualifications; the About story focuses on practical skills, engineering ambition and projects."
+  "text": "Naveen builds with no-code tools and AI assistance. His portfolio and Opility websites were created with help from Claude, ChatGPT/Codex and Gemini, with Antigravity used later. He is learning WhatsApp chatbot building and expanding agent/app development through experiments. He has developed Zapier skills and is growing capabilities with Make, n8n, HubSpot, Salesforce, Airtable and Postman. Ongoing learning includes Microsoft Learn, Google Skills, OpenAI Academy, Anthropic Academy and other listed platforms. Some experiments are unfinished; do not invent working deployments or label every listed platform expert-level. Courses remain in Qualifications; the About story focuses on practical skills and projects."
 },
   {
     "keywords": [
@@ -52,9 +52,10 @@ export const ELLA_KNOWLEDGE = [
       "about",
       "naveen",
       "profile",
+      "title",
       "מי"
     ],
-    "text": "Naveen Sharma is based in Be’er Sheva, Israel. His professional positioning is AI Automation & Integration Engineer | SaaS Implementation Specialist | Workflow Automation. He builds practical no-code workflows, AI assistants/agents, chatbots, AI-assisted websites and small applications, and API integrations."
+    "text": "Naveen Sharma is based in Be’er Sheva, Israel. His professional positioning is AI Automation & Integration Expert | SaaS Implementation Specialist | Optimizing Enterprise Operations. He builds practical no-code workflows, AI assistants/agents, chatbots, AI-assisted websites and small applications, and API integrations."
   },
   {
     "keywords": [

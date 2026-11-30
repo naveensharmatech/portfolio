@@ -50,7 +50,7 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
 });
 
 export async function onRequestGet({ env }) {
-  return json({ status: 'Ella is live', identity: ELLA_IDENTITY, knowledge_updated: '2026-11-05', ai_configured: Boolean(env?.GROQ_API_KEY), search_configured: Boolean(env?.GROQ_API_KEY), model: 'openai/gpt-oss-20b' });
+  return json({ status: 'Ella is live', identity: ELLA_IDENTITY, knowledge_updated: '2026-11-30', ai_configured: Boolean(env?.GROQ_API_KEY), search_configured: Boolean(env?.GROQ_API_KEY), model: 'openai/gpt-oss-20b' });
 }
 
 export async function onRequestPost({ request, env }) {

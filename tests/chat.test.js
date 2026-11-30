@@ -7,5 +7,5 @@ test('chat validates input and returns an explicitly labelled fallback without s
   assert.equal((await post({messages:[]})).status,400);
   assert.equal((await post({messages:[{role:'system',content:'test'}]})).status,400);
   const result=await (await post({messages:[{role:'user',content:'Who is Naveen?'}]})).json();
-  assert.equal(result.mode,'saved-knowledge');assert.equal(result.ai_status,'missing_api_key');assert.match(result.reply,/Naveen/);
+  assert.equal(result.mode,'saved-knowledge');assert.equal(result.ai_status,'missing_api_key');assert.match(result.reply,/AI Automation & Integration Expert \| SaaS Implementation Specialist \| Optimizing Enterprise Operations/);
 });
