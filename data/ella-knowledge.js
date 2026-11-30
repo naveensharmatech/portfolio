@@ -220,7 +220,7 @@ export const ELLA_KNOWLEDGE = [
       "zapier",
       "certificate"
     ],
-    "text": "Certifications & Completed Training: Zapier Academy — completed learning paths (AI Builder · MCP · Account Admin Essentials; Completed); QA Manual & Automation (Smart College and Great Learning Academy; Completed); JSM Fundamentals with AI (Atlassian; Completed); AI Agents & Autonomous Systems crash course (be10x; Completed); AI Tools Workshop (be10x; Completed); Customer Relationship Management (HP LIFE; Completed). https://naveensharma.net/#qualifications"
+    "text": "Certifications & Completed Training: Zapier Academy — completed learning paths (AI Builder · MCP · Account Admin Essentials; Completed); QA Manual & Automation (Smart College and Great Learning Academy; Completed); JSM Fundamentals with AI (Atlassian; Completed); Certificate of Mastery — Crash Course: AI Agents & Autonomous Systems (be10x; 8 November 2026; https://naveensharma.net/certifications.html?group=ai-agents); AI Tools Workshop (be10x; Completed); Customer Relationship Management (HP LIFE; Completed). https://naveensharma.net/#qualifications"
   },
   {
     "keywords": [
@@ -230,7 +230,7 @@ export const ELLA_KNOWLEDGE = [
       "course",
       "academy"
     ],
-    "text": "Training in Progress: Make Academy Foundation & Advanced training. Naveen also has hands-on practice building workflows in Make and n8n and working on AI agent projects. https://naveensharma.net/#qualifications"
+    "text": "Ongoing Professional Development: Make Academy Foundation & Advanced training is in progress. Study also spans n8n Academy, HubSpot Academy, Postman Academy, OpenAI Academy, Anthropic Academy, Microsoft Learn, Google Skills, GitHub Learn and Coursera. Naveen also has hands-on practice building workflows in Make and n8n and working on AI agent projects. https://naveensharma.net/#qualifications"
   },
   {
     "keywords": [

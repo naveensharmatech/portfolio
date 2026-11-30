@@ -150,8 +150,10 @@ const qualifications = [
       },
       {
         "title": "AI Agents & Autonomous Systems",
-        "organization": "be10x · Crash course",
-        "status": "Completed"
+        "organization": "be10x · Certificate of Mastery · November 2026",
+        "status": "Completed",
+        "certificateGroup": "ai-agents",
+        "certificateLabel": "View Certificate of Mastery"
       },
       {
         "title": "AI Tools Workshop",
@@ -170,12 +172,20 @@ const qualifications = [
     ]
   },
   {
-    "category": "Training in Progress",
+    "category": "Ongoing Professional Development",
     "items": [
       {
         "title": "Foundation & Advanced training",
         "organization": "Make Academy",
         "status": "In progress"
+      },
+      {
+        "title": "Workflow automation, CRM & API testing",
+        "organization": "n8n Academy · HubSpot Academy · Postman Academy"
+      },
+      {
+        "title": "AI tools & development",
+        "organization": "OpenAI Academy · Anthropic Academy · Microsoft Learn · Google Skills · GitHub Learn · Coursera"
       }
     ]
   }
@@ -432,8 +442,8 @@ seat_count: 25`}</pre>
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
               <h3 className="mb-5 text-lg font-semibold">{category}</h3>
               <div className="space-y-5">{items.map(({ title, organization, status, certificateGroup, certificateLabel }) => <div key={title} className="border-t border-[#172321]/10 pt-5">
-                <span className="inline-flex rounded-full bg-[#eaf3dc] px-3 py-1 text-xs font-semibold text-[#40572d]">{status}</span>
-                <h4 className="mt-3 font-semibold">{title}</h4>
+                {status && <span className="mb-3 inline-flex rounded-full bg-[#eaf3dc] px-3 py-1 text-xs font-semibold text-[#40572d]">{status}</span>}
+                <h4 className="font-semibold">{title}</h4>
                 <p className="mt-1 text-sm text-[#5c6d65]">{organization}</p>
                 {title.startsWith("Zapier Academy") && <a href="/zapier-expertise.html" target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm font-semibold underline underline-offset-4">Zapier Expertise ↗</a>}
                 {certificateGroup && <a href={`/certifications.html?group=${certificateGroup}`} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm font-semibold underline underline-offset-4">{certificateLabel} ↗</a>}

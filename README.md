@@ -131,7 +131,7 @@ Test files and past passing runs are not a guarantee that every current integrat
 
 My paid SaaS work involved healthcare intake configuration, conditional forms, JSON/data mapping, document generation, eSignature routing and workflow validation. That experience supports my current automation direction.
 
-Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials**. I completed the be10x AI Agents & Autonomous Systems crash course. Make Academy Foundation & Advanced training is in progress. [Explore qualifications](https://naveensharma.net/#qualifications).
+Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials**. I earned the [be10x Certificate of Mastery](https://naveensharma.net/certifications.html?group=ai-agents) for the AI Agents & Autonomous Systems crash course. Ongoing professional development includes Make Academy, n8n Academy, HubSpot Academy, Postman Academy and AI development resources. [Explore qualifications](https://naveensharma.net/#qualifications).
 
 ## 📬 Let’s connect
 

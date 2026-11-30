@@ -22,6 +22,7 @@
     jira: {title:'Jira Expertise', issuer:'Atlassian · JSM credential and two completed course badges', documents:[['JSM Fundamentals with AI','JSM Fundamentals with AI.pdf'],['Get started quickly with Jira Service Management','Naveen Sharma - Get started quickly with Jira Service Management Course.pdf'],['Manage customer requests in Jira Service Management','Naveen Sharma - Manage customer requests in Jira Service Management Course.pdf']]},
     testing: {title:'Automation Testing Certificate', issuer:'Great Learning Academy', documents:[['Introduction to Automation Testing','Automation Testing.pdf']]},
     ai: {title:'AI Tools Workshop Certificate', issuer:'be10x', documents:[['AI Tools and ChatGPT Workshop','Certificate AI Tools Workshop.pdf']]},
+    'ai-agents': {title:'Certificate of Mastery — AI Agents & Autonomous Systems', issuer:'be10x · AI Career Accelerator Program · 8 November 2026', documents:[['Crash Course: AI Agents & Autonomous Systems','be10x-ai-agents-certificate.png']]},
     crm: {title:'CRM Certificate', issuer:'HP LIFE · HP Foundation', documents:[['Customer Relationship Management','Customer Relationship Management  — CRM.pdf']]}
   };
   const selected = groups[new URLSearchParams(location.search).get('group')];
@@ -32,8 +33,9 @@
     const id='certificate-'+(++index), url='/docs/'+encodeURIComponent(file);
     const section=document.createElement('section');section.id=id;
     const heading=document.createElement('h2');heading.textContent=title;
-    const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noreferrer';link.textContent='Open PDF ↗';
-    const frame=document.createElement('img');frame.src='/certificate-previews/'+encodeURIComponent(file.replace(/\.pdf$/,'.jpg'));frame.alt=title+' — Naveen Sharma';frame.loading='lazy';frame.style.cssText='display:block;width:100%;height:auto;margin-top:18px;border-radius:12px';
+    const isPdf=file.endsWith('.pdf');
+    const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noreferrer';link.textContent=isPdf?'Open PDF ↗':'Open original certificate ↗';
+    const frame=document.createElement('img');frame.src=isPdf?'/certificate-previews/'+encodeURIComponent(file.replace(/\.pdf$/,'.jpg')):url;frame.alt=title+' — Naveen Sharma';frame.loading='lazy';frame.style.cssText='display:block;width:100%;height:auto;margin-top:18px;border-radius:12px';
     section.append(heading,link,frame);document.getElementById('documents').append(section);
     const navLink=document.createElement('a');navLink.href='#'+id;navLink.textContent=title;document.getElementById('navigation').append(navLink);
   }
