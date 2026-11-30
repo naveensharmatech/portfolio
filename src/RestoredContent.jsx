@@ -171,14 +171,14 @@ export function EllaChat() {
   const dock=(point,persist=true,side)=>{
     const b=bounds(), right=side?side==='right':point.x>(b.left+b.right)/2;
     const next=place({x:right?b.right:b.left,y:point.y});
-    if(persist)try{localStorage.setItem(storageKey,JSON.stringify({side:right?'right':'left',y:next.y/innerHeight}));}catch{}
+    if(persist)try{localStorage.setItem(storageKey,JSON.stringify({side:right?'right':'left',y:next.y/innerHeight}));}catch{ /* Keep the position for this session if storage is unavailable. */ }
     return next;
   };
   useEffect(()=>{
     try{
       const saved=JSON.parse(localStorage.getItem(storageKey));
       if(['left','right'].includes(saved?.side)&&Number.isFinite(saved?.y))dock({x:0,y:saved.y*innerHeight},false,saved.side);
-    }catch{}
+    }catch{ /* Use the default position if stored data is unavailable or invalid. */ }
     const resize=()=>{if(positionRef.current&&!dragRef.current)dock(positionRef.current);};
     const button=toggleRef.current;
     const stopTouch=event=>{if(dragRef.current&&event.cancelable)event.preventDefault();};
@@ -221,7 +221,7 @@ export function EllaChat() {
     const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[event.key];
     if(event.key==='Home'){
       event.preventDefault();positionRef.current=null;setPosition(null);
-      try{localStorage.removeItem(storageKey);}catch{}return;
+      try{localStorage.removeItem(storageKey);}catch{ /* The in-memory position is already reset. */ }return;
     }
     if(!delta)return;
     event.preventDefault();

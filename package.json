@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test:acceptance": "playwright test",
     "test:chat": "node --test tests/chat.test.js",
-    "check:content": "node scripts/check-content.mjs"
+    "check:content": "node scripts/check-content.mjs",
+    "lint": "eslint ."
   },
   "dependencies": {
     "lucide-react": "^0.383.0",
@@ -18,10 +19,13 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.64.0",
     "@tailwindcss/postcss": "^4.3.3",
     "@vitejs/plugin-react": "^6.1.1",
     "autoprefixer": "^10.4.20",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "postcss": "^8.4.48",
     "tailwindcss": "^4.3.3",
     "vite": "^8.3.2"

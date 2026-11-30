@@ -7,7 +7,7 @@
 3. Leave the root directory at the repository root.
 4. Set build command: `npm run build`.
 5. Set build output directory: `dist`.
-6. Use Node.js 22.12+ (the current Vite toolchain requires it).
+6. Use Node.js 22.13+ for the current build and lint toolchain.
 7. Keep credentials in Cloudflare environment variables, never in source or
    `VITE_*` variables, which are included in browser bundles.
 
@@ -26,6 +26,9 @@ npm run preview
 
 Feature-branch preview deployments can be enabled in Cloudflare Pages to verify
 changes before merging. No Wrangler install or Vite minifier changes are needed.
+
+Use the deployed Git commit SHA as the release identifier. Record that SHA and
+the Cloudflare deployment URL when documenting a release or rollback.
 
 ## Production Verification
 

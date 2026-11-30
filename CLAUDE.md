@@ -2,7 +2,7 @@
 
 ## Commands
 
-Use Node.js 22.12+ and `npm ci`. Run `npm run build`, `npm run test:chat`, and
+Use Node.js 22.13+ and `npm ci`. Run `npm run lint`, `npm run build`, `npm run test:chat`, and
 `npm run test:acceptance`. The acceptance suite uses Chromium and axe.
 
 ## Architecture
