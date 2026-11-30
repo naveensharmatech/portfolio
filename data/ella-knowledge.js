@@ -44,7 +44,7 @@ export const ELLA_KNOWLEDGE = [
     "airtable",
     "postman"
   ],
-  "text": "Naveen builds with no-code tools and AI assistance. His portfolio and Opility websites were created with help from Claude, ChatGPT/Codex and Gemini, with Antigravity used later. He is learning WhatsApp chatbot building and expanding agent/app development through experiments. He has developed Zapier skills and is growing capabilities with Make, n8n, HubSpot, Salesforce, Airtable and Postman. Ongoing learning includes Microsoft Learn, Google Skills, OpenAI Academy, Anthropic Academy and other listed platforms. Some experiments are unfinished; do not invent working deployments or label every listed platform expert-level. Courses remain in Qualifications; the About story focuses on practical skills and projects."
+  "text": "Naveen builds with no-code tools and AI assistance. His portfolio and Opility websites were created with help from Claude, ChatGPT/Codex and Gemini, with Antigravity used later. He is learning WhatsApp chatbot building and expanding agent/app development through experiments. He has developed Zapier skills and is growing capabilities with Make, n8n, HubSpot, Salesforce, Airtable and Postman. Some experiments are unfinished; do not invent working deployments or label every listed platform expert-level. Courses are listed under Education & Professional Development; the About story focuses on practical skills and projects."
 },
   {
     "keywords": [
@@ -186,7 +186,7 @@ export const ELLA_KNOWLEDGE = [
       "workflow",
       "validation"
     ],
-    "text": "Workflow QA & validation: Test forms, dropdowns, mappings, and document outputs; track defects before handoff. Skills: Quality Assurance (QA/UAT), Functional Testing, Regression Testing, Defect Management. Context: Bolt Healthcare & QA learning"
+    "text": "Workflow QA & validation: Test forms, dropdowns, mappings, and document outputs; track defects before handoff. Skills: Quality Assurance (QA/UAT), Functional Testing, Regression Testing, Defect Management. Context: Bolt Healthcare & QA training"
   },
   {
     "keywords": [
@@ -201,7 +201,7 @@ export const ELLA_KNOWLEDGE = [
       "administration",
       "governance"
     ],
-    "text": "Administration & governance: Apply concepts studied across Zapier Academy’s administration, security, and MCP courses. Skills: Zapier Administration, Monitoring and Alerting, AI Governance, Model Context Protocol (MCP). Context: Completed Zapier Academy learning"
+    "text": "Administration & governance: Apply concepts studied across Zapier Academy’s administration, security, and MCP courses. Skills: Zapier Administration, Monitoring and Alerting, AI Governance, Model Context Protocol (MCP). Context: Completed Zapier Academy training"
   },
   {
     "keywords": [
@@ -220,7 +220,7 @@ export const ELLA_KNOWLEDGE = [
       "zapier",
       "certificate"
     ],
-    "text": "Certifications: Zapier Academy — completed learning paths (AI Builder · MCP · Account Admin Essentials; Completed); QA Manual & Automation (Smart College and Great Learning Academy; Completed); JSM Fundamentals with AI (Atlassian; Completed); AI Tools Workshop (be10x; Completed); Customer Relationship Management (HP LIFE; Completed). https://naveensharma.net/#qualifications"
+    "text": "Certifications & Completed Training: Zapier Academy — completed learning paths (AI Builder · MCP · Account Admin Essentials; Completed); QA Manual & Automation (Smart College and Great Learning Academy; Completed); JSM Fundamentals with AI (Atlassian; Completed); AI Agents & Autonomous Systems crash course (be10x; Completed); AI Tools Workshop (be10x; Completed); Customer Relationship Management (HP LIFE; Completed). https://naveensharma.net/#qualifications"
   },
   {
     "keywords": [
@@ -230,7 +230,7 @@ export const ELLA_KNOWLEDGE = [
       "course",
       "academy"
     ],
-    "text": "Currently Learning: Make Academy · n8n Academy · HubSpot (Automation and CRM; In progress); OpenAI · Anthropic · Postman (AI tools and API testing; In progress); Airtable · Salesforce · Asana (Business platforms; In progress); Microsoft Learn · GitHub Learn · Google Skills · Coursera (Continuing professional development; In progress). https://naveensharma.net/#qualifications"
+    "text": "Training in Progress: Make Academy Foundation & Advanced training. Naveen also has hands-on practice building workflows in Make and n8n and working on AI agent projects. https://naveensharma.net/#qualifications"
   },
   {
     "keywords": [

@@ -127,7 +127,7 @@ const qualifications = [
     ]
   },
   {
-    "category": "Certifications",
+    "category": "Certifications & Completed Training",
     "items": [
       {
         "title": "Zapier Academy",
@@ -149,6 +149,11 @@ const qualifications = [
         "certificateLabel": "Jira Expertise"
       },
       {
+        "title": "AI Agents & Autonomous Systems",
+        "organization": "be10x · Crash course",
+        "status": "Completed"
+      },
+      {
         "title": "AI Tools Workshop",
         "organization": "be10x",
         "status": "Completed",
@@ -165,26 +170,11 @@ const qualifications = [
     ]
   },
   {
-    "category": "Currently Learning",
+    "category": "Training in Progress",
     "items": [
       {
-        "title": "Make Academy · n8n Academy · HubSpot",
-        "organization": "Automation and CRM",
-        "status": "In progress"
-      },
-      {
-        "title": "OpenAI · Anthropic · Postman",
-        "organization": "AI tools and API testing",
-        "status": "In progress"
-      },
-      {
-        "title": "Airtable · Salesforce · Asana",
-        "organization": "Business platforms",
-        "status": "In progress"
-      },
-      {
-        "title": "Microsoft Learn · GitHub Learn · Google Skills · Coursera",
-        "organization": "Continuing professional development",
+        "title": "Foundation & Advanced training",
+        "organization": "Make Academy",
         "status": "In progress"
       }
     ]
@@ -234,9 +224,9 @@ const projects = [
 const capabilities = [
   { icon: Bot, title: "AI & workflow automation", text: "Build practical automations and assistants that connect business processes.", source: "Projects & practical builds", skills: ["AI Automation","Workflow Automation","AI Agents","No-Code Development"] },
   { icon: Workflow, title: "SaaS implementation & integration", text: "Configure intake workflows, map fields, and connect systems around agency requirements.", source: "Bolt Healthcare", skills: ["SaaS Implementation","System Configuration","Data Mapping & Schema Design","REST APIs"] },
-  { icon: FileCheck2, title: "Workflow QA & validation", text: "Test forms, dropdowns, mappings, and document outputs; track defects before handoff.", source: "Bolt Healthcare & QA learning", skills: ["Quality Assurance (QA/UAT)","Functional Testing","Regression Testing","Defect Management"] },
+  { icon: FileCheck2, title: "Workflow QA & validation", text: "Test forms, dropdowns, mappings, and document outputs; track defects before handoff.", source: "Bolt Healthcare & QA training", skills: ["Quality Assurance (QA/UAT)","Functional Testing","Regression Testing","Defect Management"] },
   { icon: Code2, title: "Technical operations & quality", text: "Manage institute operations and lab systems, and follow production quality procedures.", source: "Shivam Institute & Vishay", skills: ["IT Operations","Operations Management","Quality Control","Standard Operating Procedure (SOP)"] },
-  { icon: FileCheck2, title: "Administration & governance", text: "Apply concepts studied across Zapier Academy’s administration, security, and MCP courses.", source: "Completed Zapier Academy learning", skills: ["Zapier Administration","Monitoring and Alerting","AI Governance","Model Context Protocol (MCP)"] },
+  { icon: FileCheck2, title: "Administration & governance", text: "Apply concepts studied across Zapier Academy’s administration, security, and MCP courses.", source: "Completed Zapier Academy training", skills: ["Zapier Administration","Monitoring and Alerting","AI Governance","Model Context Protocol (MCP)"] },
 ];
 
 export default function App() {
@@ -426,7 +416,7 @@ seat_count: 25`}</pre>
             <h3 id="platform-concepts-title" className="text-xl font-semibold">Zapier, n8n &amp; Make — visual concepts</h3>
             <figure className="mt-6">
               <a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" aria-label="Open automation platform comparison at full size"><img src="/images/automation-platform-concepts-640.webp" srcSet="/images/automation-platform-concepts-640.webp 640w, /images/automation-platform-concepts-1200.webp 1200w, /images/automation-platform-concepts-2000.webp 2000w" sizes="(min-width: 2100px) 2000px, 94vw" alt="Visual comparison of a Zapier Zap with triggers, paths and steps; an n8n workflow with nodes; and a Make scenario with modules and a router." width="2000" height="938" loading="lazy" className="h-auto w-full rounded-xl"/></a>
-              <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="text-sm text-[#52615c]">A visual reference for the platforms I’m building with and learning.</p><a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" className="text-sm font-semibold underline underline-offset-4">View full-size comparison <ArrowUpRight size={14} className="inline"/></a></figcaption>
+              <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="text-sm text-[#52615c]">Compare workflow building blocks in Zapier, n8n and Make.</p><a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" className="text-sm font-semibold underline underline-offset-4">View full-size comparison <ArrowUpRight size={14} className="inline"/></a></figcaption>
             </figure>
           </section>
         </section>
@@ -436,8 +426,8 @@ seat_count: 25`}</pre>
           <div className="portfolio-frame"><Approach /></div>
         </section>
 
-        <section id="qualifications" tabIndex={-1} className="portfolio-frame py-16 md:py-28">
-          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Learning through practice.</h2></div>
+        <section id="qualifications" tabIndex={-1} aria-labelledby="qualifications-title" className="portfolio-frame py-16 md:py-28">
+          <h2 id="qualifications-title" className="mb-12 text-4xl font-semibold tracking-[-.04em]">Education &amp; Professional Development</h2>
           <div className="grid gap-5 md:grid-cols-3">
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
               <h3 className="mb-5 text-lg font-semibold">{category}</h3>

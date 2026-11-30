@@ -127,11 +127,11 @@ npm run test:acceptance
 
 Test files and past passing runs are not a guarantee that every current integration or device has been verified. See [validation coverage](MOBILE_OPTIMIZATION.md). The [October release record](DEPLOYMENT_COMPLETED.md) is historical evidence for its named commit, not the current deployment status.
 
-## 🎓 Background and learning
+## 🎓 Education and professional development
 
 My paid SaaS work involved healthcare intake configuration, conditional forms, JSON/data mapping, document generation, eSignature routing and workflow validation. That experience supports my current automation direction.
 
-Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials**. I’m continuing practical learning across Make, n8n, CRM tools, AI platforms and API testing. [Explore qualifications](https://naveensharma.net/#qualifications).
+Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials**. I completed the be10x AI Agents & Autonomous Systems crash course. Make Academy Foundation & Advanced training is in progress. [Explore qualifications](https://naveensharma.net/#qualifications).
 
 ## 📬 Let’s connect
 
