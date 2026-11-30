@@ -106,7 +106,7 @@ The README describes the application; it does not generate the website. An older
 
 ## 🚀 Run locally
 
-Use **Node.js 22.12+** and npm.
+Use **Node.js 22.13+** and npm.
 
 ```bash
 npm ci
@@ -116,6 +116,7 @@ npm run dev
 Build and check:
 
 ```bash
+npm run lint
 npm run build
 npm run test:chat
 npm run check:content
@@ -138,6 +139,8 @@ Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials*
 Open to AI/workflow automation, implementation and integration opportunities, remote work that can hire in Israel, and freelance projects.
 
 [Contact Naveen](https://naveensharma.net/#contact) · [LinkedIn](https://www.linkedin.com/in/naveensharmatech/) · [Business enquiries](https://opility.com/contact)
+
+For maintenance changes, see [Contributing](CONTRIBUTING.md). For private security reports, see the [security policy](SECURITY.md).
 
 ## Visuals and maintenance
 
