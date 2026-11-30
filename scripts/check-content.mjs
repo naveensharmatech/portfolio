@@ -14,7 +14,7 @@ for(const path of ['src/App.jsx','data/ella-knowledge.js','docs/career/experienc
  assert(!/SaaS Implementation Specialist &(?:amp;)? Workflow QA/.test(text), `${path}: implementation is the primary title.`);
  assert(!text.includes('500+ dynamic forms'),`${path}: unverified metric returned.`);
 }
-assert(handler.includes("knowledge_updated: '2026-11-05'"));
+assert(handler.includes("knowledge_updated: '2026-11-30'"));
 for(const path of walk('public').filter(p=>p.endsWith('.html'))) assert(read(path).includes('/portfolio-theme.css'),`${path}: shared theme missing.`);
 for(const path of ['public/cv.html','public/cv-he.html']) assert(!/Franchise Owner &amp; Trainer|בעל סניף בזכיינות ומדריך/.test(read(path)),`${path}: old title.`);
 assert(read('README.md').includes('docs/assets/portfolio-banner.svg'));

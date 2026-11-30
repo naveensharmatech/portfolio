@@ -8,7 +8,7 @@
 
 ### Turning curiosity into practical AI solutions.
 
-**AI Automation & Integration Engineer · SaaS Implementation Specialist · Workflow Automation**
+**AI Automation & Integration Expert | SaaS Implementation Specialist | Optimizing Enterprise Operations**
 
 [![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-naveensharma.net-172321?style=for-the-badge)](https://naveensharma.net/)
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveensharmatech/)
