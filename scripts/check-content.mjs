@@ -23,6 +23,7 @@ assert(knowledge.includes('50+ stores per run') && knowledge.includes('~40 minut
 assert(app.includes('35+ client accounts supported'), 'Bolt client-account scope must be stated.');
 assert(app.includes('50+ records per run') && app.includes('~30 minutes saved per batch'), 'Lead generator impact must use supplied figures.');
 assert(app.includes('50+ stores per run') && app.includes('~40 minutes saved per batch'), 'Shopify extractor impact must use supplied figures.');
+assert(!app.includes('text-[#34443e]'), 'Technical skill chips must use theme-aware text colors for dark-mode contrast.');
 const lock=JSON.parse(read('package-lock.json'));
 assert(lock.packages['node_modules/minimatch']?.version === '11.0.10', 'minimatch must be on patched 11.0.10 or later before CI audit.');
 
