@@ -3,7 +3,7 @@
 | Change | Source |
 | --- | --- |
 | Hero, nav, projects, experience, qualifications, tools | `src/App.jsx` (lowercase `projects`, `qualifications`, `tools`, plus inline experience records) |
-| Workflow gallery, experiments, additional work, story details, Ella UI | `src/RestoredContent.jsx` |
+| Story details, approach content and Ella UI | `src/RestoredContent.jsx` |
 | Main theme, type and motion | `src/index.css`, `tailwind.config.js` |
 | Standalone page theme and motion | `public/portfolio-theme.css` |
 | Intake demo and its actual interaction code | `public/intake-builder-demo.html` (inline script) |

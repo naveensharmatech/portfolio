@@ -38,16 +38,15 @@ I contribute requirements, workflow logic, configuration, design decisions, trou
 | --- | --- | --- |
 | [Personal portfolio & Ella](https://naveensharma.net/) | This React website, interactive demonstrations and Ella, my personal site assistant | Website available; live AI depends on provider configuration |
 | [Intake & Mapping Workbench](https://naveensharma.net/intake-builder-demo) | Sample-data forms, conditional fields, validation, signatures and mapped document output | Interactive demonstration |
-| [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | JavaScript classification, routing documentation and Gmail/HubSpot workflow examples | Reference code; external Zap inactive after trial expiry |
-| [Automation & Agent Lab](https://naveensharma.net/#zapier-experiments) | Gmail acknowledgments, email-routing designs, chatbot configuration and assistant experiments | Working examples, drafts and concepts labelled individually |
-| [Opility](https://opility.com/) | My venture across AI, Dev, QA and Studio, including its business website assistant Ella | Under development |
-| [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | A proposed approach to normalizing records and transforming payloads | Concept; executable implementation not yet published |
+| [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail intake, filtering, structured classification logic, priority routing and HubSpot/email actions | Architecture and source walkthrough; quantified impact pending baseline measurement |
+| [Opility](https://opility.com/) | Independent consulting and project brand for practical AI, automation and digital solutions | Independent brand; separate from employment history |
+| [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Data normalization, validation, duplicate checks and structured output routing | Independent workflow project |
 
-The site also documents B2B and Shopify extraction projects, academic work and QA learning materials. Workflow-reference graphics are learning references, not claims that I built or deployed those workflows.
+The site documents B2B and Shopify extraction projects, SaaS onboarding architecture, interactive sample-data demonstrations and verified employment experience.
 
 ## 🤖 Ella — my personal site assistant
 
-Ella helps visitors explore my experience, projects and learning, and discuss AI, automation and related questions. The React interface calls a Cloudflare Pages Function. The server uses relevant public site knowledge and a configured AI provider; if that connection is unavailable, it returns a clearly labelled saved-knowledge answer.
+Ella helps visitors explore my professional experience, projects, capabilities and qualifications, and discuss AI, automation and related questions. The React interface calls a Cloudflare Pages Function. The server uses relevant public site knowledge and a configured AI provider; if that connection is unavailable, it returns a clearly labelled saved-knowledge answer.
 
 Ella is part of this codebase, not a separate repository. The assistant on Opility uses its own business context.
 
@@ -75,7 +74,7 @@ Ella is part of this codebase, not a separate repository. The assistant on Opili
 | Websites and delivery | React, Vite, GitHub and Cloudflare Pages |
 | Continuing development | Make, n8n, CRM platforms, assistants, agents and API testing |
 
-These tools reflect a mix of project use and ongoing learning. Code-based builds are AI-assisted; tool logos do not imply expert-level proficiency.
+The portfolio focuses on practical workflow implementation, SaaS configuration, API integration and QA. Tool familiarity is presented by category; no unsupported proficiency claims are made.
 
 ## ✨ Inside the current website
 
@@ -85,7 +84,7 @@ These tools reflect a mix of project use and ongoing learning. Code-based builds
 - Project descriptions with links to source code, demonstrations and supporting documents.
 - Interactive sample-data workbenches for forms, field mapping and document workflows.
 - Experience, qualifications, certificate evidence, résumé links and my personal story.
-- An automation learning gallery and experiments with their individual development status.
+- Recruiter-focused project case studies with architecture and evidence links.
 - Ella’s chat interface, server-side handler and public knowledge source.
 
 ## 🗂️ Where the current code lives
@@ -93,7 +92,7 @@ These tools reflect a mix of project use and ongoing learning. Code-based builds
 | Path | Purpose |
 | --- | --- |
 | [src/App.jsx](src/App.jsx) | Main page, current headline, sections, projects and experience |
-| [src/RestoredContent.jsx](src/RestoredContent.jsx) | Ella interface, additional content, experiments and workflow gallery |
+| [src/RestoredContent.jsx](src/RestoredContent.jsx) | Ella interface and shared story/approach components |
 | [src/index.css](src/index.css) | Website styling and theme rules |
 | [functions/api/chat.js](functions/api/chat.js) | Ella’s server-side request handler and fallback |
 | [data/ella-knowledge.js](data/ella-knowledge.js) | Public knowledge used by Ella |
@@ -128,11 +127,11 @@ npm run test:acceptance
 
 Test files and past passing runs are not a guarantee that every current integration or device has been verified. See [validation coverage](MOBILE_OPTIMIZATION.md). The [October release record](DEPLOYMENT_COMPLETED.md) is historical evidence for its named commit, not the current deployment status.
 
-## 🎓 Background and learning
+## 🎓 Education & credentials
 
 My paid SaaS work involved healthcare intake configuration, conditional forms, JSON/data mapping, document generation, eSignature routing and workflow validation. That experience supports my current automation direction.
 
-Completed Zapier Academy paths: **AI Builder · MCP · Account Admin Essentials**. I’m continuing practical learning across Make, n8n, CRM tools, AI platforms and API testing. [Explore qualifications](https://naveensharma.net/#qualifications).
+Completed credentials: **Zapier AI Builder · Zapier MCP · Zapier Account Admin Essentials · Atlassian JSM Fundamentals with AI · QA Manual & Automation**. Education: **BCA, Amity University Online**. [Explore qualifications](https://naveensharma.net/#qualifications).
 
 ## 📬 Let’s connect
 

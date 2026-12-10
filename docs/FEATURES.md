@@ -2,7 +2,7 @@
 
 - Green light/dark theme, readable type, responsive navigation and résumé links.
 - Dimensional navigation and card hover/focus feedback, with reduced-motion support.
-- Personal projects, paid implementation experience, learning references and work in progress labelled separately.
+- Professional experience, recruiter-focused project case studies and interactive sample-data demonstrations.
 - Interactive fictional-data intake/mapping/signature demo, manufacturing handoff and academy experience pages.
 - Qualification pages, original supporting certificates and academic documents.
 - Ella’s React UI calls `/api/chat`, implemented by Cloudflare Pages Functions.

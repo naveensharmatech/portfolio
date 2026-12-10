@@ -46,7 +46,8 @@ test('400% equivalent reflow, newest content and local assets',async({page,reque
   // WCAG reflow: 1280 CSS-pixel desktop at 400% becomes a 320 CSS-pixel viewport.
   await page.setViewportSize({width:320,height:720});await page.goto('/');
   await expect(page.getByRole('link',{name:'Naveen Sharma home'})).toHaveText('Naveen Sharma');
-  await expect(page.getByText('Workflow automation · Inactive prototype')).toBeVisible();
+  await expect(page.getByRole('heading',{name:'SaaS Implementation & AI Workflow Automation Specialist'})).toBeVisible();
+  await expect(page.getByText('Business problem',{exact:true}).first()).toBeVisible();
   await expect(page.getByRole('link',{name:'Zapier Expertise ↗'})).toBeVisible();
   const paths=await page.locator('[href],[src]').evaluateAll(es=>[...new Set(es.flatMap(e=>[e.getAttribute('href'),e.getAttribute('src')]).filter(v=>v?.startsWith('/')&&!v.startsWith('//')))]);
   for(const path of paths)expect((await request.get(path)).ok(),path).toBe(true);
@@ -78,7 +79,7 @@ for (const width of [320, 375, 390, 430, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
     const heading = page.locator('#hero-title');
-    await expect(heading).toHaveText('Turning Curiosity Into Practical AI Solutions.');
+    await expect(heading).toHaveText('SaaS Implementation & AI Workflow Automation Specialist');
     const layout = await heading.evaluate(element => ({
       spacing: getComputedStyle(element).letterSpacing,
       fits: element.scrollWidth <= element.clientWidth,
