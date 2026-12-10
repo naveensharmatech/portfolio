@@ -215,7 +215,7 @@ seat_count: 25`}</pre>
 
         <section id="tools" tabIndex={-1} className="portfolio-frame py-16 md:py-24">
           <div className="mb-10"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Core technical &amp; operational stack</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Tools, integrations &amp; delivery.</h2></div>
-          <div className="grid gap-5 md:grid-cols-3">{skillGroups.map(group => <article key={group.title} className="rounded-3xl border border-[#172321]/10 bg-white p-6"><h3 className="text-lg font-semibold">{group.title}</h3><ul className="mt-5 flex flex-wrap gap-2">{group.items.map(item => <li key={item} className="rounded-full bg-[#f0f3ef] px-3 py-2 text-sm text-[#34443e]">{item}</li>)}</ul></article>)}</div>
+          <div className="grid gap-5 md:grid-cols-3">{skillGroups.map(group => <article key={group.title} className="rounded-3xl border border-[#172321]/10 bg-white p-6"><h3 className="text-lg font-semibold">{group.title}</h3><ul className="mt-5 flex flex-wrap gap-2">{group.items.map(item => <li key={item} className="rounded-full bg-[#f0f3ef] px-3 py-2 text-sm text-ink">{item}</li>)}</ul></article>)}</div>
         </section>
 
         <section id="capabilities" tabIndex={-1} className="bg-[#172321] py-16 text-white md:py-28">
