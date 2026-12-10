@@ -20,9 +20,7 @@
   const groups = {
     qa: {title:'QA Manual & Automation', issuer:'Smart College · Great Learning Academy', documents:[['Quality Assurance Engineering — Web & Mobile','Quality Assurance Engineering (Web & Mobile).pdf'],['Introduction to Automation Testing','Automation Testing.pdf']]},
     jira: {title:'Jira Expertise', issuer:'Atlassian · JSM credential and two completed course badges', documents:[['JSM Fundamentals with AI','JSM Fundamentals with AI.pdf'],['Get started quickly with Jira Service Management','Naveen Sharma - Get started quickly with Jira Service Management Course.pdf'],['Manage customer requests in Jira Service Management','Naveen Sharma - Manage customer requests in Jira Service Management Course.pdf']]},
-    testing: {title:'Automation Testing Certificate', issuer:'Great Learning Academy', documents:[['Introduction to Automation Testing','Automation Testing.pdf']]},
-    ai: {title:'AI Tools Workshop Certificate', issuer:'be10x', documents:[['AI Tools and ChatGPT Workshop','Certificate AI Tools Workshop.pdf']]},
-    crm: {title:'CRM Certificate', issuer:'HP LIFE · HP Foundation', documents:[['Customer Relationship Management','Customer Relationship Management  — CRM.pdf']]}
+    testing: {title:'Automation Testing Certificate', issuer:'Great Learning Academy', documents:[['Introduction to Automation Testing','Automation Testing.pdf']]}
   };
   const selected = groups[new URLSearchParams(location.search).get('group')];
   const entries = selected ? [selected] : Object.values(groups);
