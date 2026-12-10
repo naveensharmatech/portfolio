@@ -14,6 +14,12 @@ assert(!app.includes('trial expiry'));
 assert(app.indexOf('id="experience"') < app.indexOf('id="projects"'), 'Experience must precede personal projects.');
 assert(!app.includes('[X'), 'Public portfolio UI must not expose unfilled metric placeholders.');
 assert(!read('src/RestoredContent.jsx').includes('const earlierProjects'), 'Retired earlier-project list must not remain in the active component bundle.');
+assert(read('src/RestoredContent.jsx').includes('Available for full-time, remote, hybrid or B2B contract roles'), 'About details must present a clear employment-ready work setup.');
+assert(!read('src/RestoredContent.jsx').includes('commercial venture'), 'Opility must remain a subtle independent project brand in the public profile.');
+assert(knowledge.includes('35+ client accounts supported'), 'Ella knowledge must match the updated Bolt implementation scope.');
+assert(knowledge.includes('50+ records per run') && knowledge.includes('~30 minutes saved per batch'), 'Ella knowledge must match lead-generator impact.');
+assert(knowledge.includes('50+ stores per run') && knowledge.includes('~40 minutes saved per batch'), 'Ella knowledge must match Shopify-extractor impact.');
+
 assert(app.includes('35+ client accounts supported'), 'Bolt client-account scope must be stated.');
 assert(app.includes('50+ records per run') && app.includes('~30 minutes saved per batch'), 'Lead generator impact must use supplied figures.');
 assert(app.includes('50+ stores per run') && app.includes('~40 minutes saved per batch'), 'Shopify extractor impact must use supplied figures.');
