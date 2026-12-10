@@ -39,7 +39,7 @@ I contribute requirements, workflow logic, configuration, design decisions, trou
 | [Personal portfolio & Ella](https://naveensharma.net/) | This React website, interactive demonstrations and Ella, my personal site assistant | Website available; live AI depends on provider configuration |
 | [Intake & Mapping Workbench](https://naveensharma.net/intake-builder-demo) | Sample-data forms, conditional fields, validation, signatures and mapped document output | Interactive demonstration |
 | [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail intake, filtering, structured classification logic, priority routing and HubSpot/email actions | Architecture and source walkthrough; quantified impact pending baseline measurement |
-| [Opility](https://opility.com/) | My venture across AI, Dev, QA and Studio, including its business website assistant Ella | Under development |
+| [Opility](https://opility.com/) | Independent consulting and project brand for practical AI, automation and digital solutions | Independent brand; separate from employment history |
 | [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Data normalization, validation, duplicate checks and structured output routing | Independent workflow project |
 
 The site documents B2B and Shopify extraction projects, SaaS onboarding architecture, interactive sample-data demonstrations and verified employment experience.
@@ -92,7 +92,7 @@ The portfolio focuses on practical workflow implementation, SaaS configuration, 
 | Path | Purpose |
 | --- | --- |
 | [src/App.jsx](src/App.jsx) | Main page, current headline, sections, projects and experience |
-| [src/RestoredContent.jsx](src/RestoredContent.jsx) | Ella interface, additional content, experiments and workflow gallery |
+| [src/RestoredContent.jsx](src/RestoredContent.jsx) | Ella interface and shared story/approach components |
 | [src/index.css](src/index.css) | Website styling and theme rules |
 | [functions/api/chat.js](functions/api/chat.js) | Ella’s server-side request handler and fallback |
 | [data/ella-knowledge.js](data/ella-knowledge.js) | Public knowledge used by Ella |
