@@ -103,7 +103,7 @@ export const ELLA_KNOWLEDGE = [
       "lead",
       "generator"
     ],
-    "text": "B2B Lead Generator — Data extraction · Published product. A published Apify actor for discovering businesses and structuring publicly available company contact data. 50+ records per run; estimated time saved: ~30 minutes per batch compared with manual research. Stack: Apify, Crawlee, Node.js. https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones"
+    "text": "B2B Lead Generator — Data extraction · Published product. A published Apify actor for discovering businesses and structuring publicly available company contact data. 50+ records per run; ~30 minutes saved per batch compared with manual research. Stack: Apify, Crawlee, Node.js. https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones"
   },
   {
     "keywords": [
@@ -112,7 +112,7 @@ export const ELLA_KNOWLEDGE = [
       "lead",
       "extractor"
     ],
-    "text": "Shopify Store Lead Extractor — Data extraction · Published product. A published actor that gathers public store details and organizes them for research workflows. 50+ stores per run; estimated time saved: ~40 minutes per batch compared with manual research. Stack: Python, Apify, BeautifulSoup. https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps"
+    "text": "Shopify Store Lead Extractor — Data extraction · Published product. A published actor that gathers public store details and organizes them for research workflows. 50+ stores per run; ~40 minutes saved per batch compared with manual research. Stack: Python, Apify, BeautifulSoup. https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps"
   },
   {
     "keywords": [
