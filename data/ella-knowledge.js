@@ -44,7 +44,7 @@ export const ELLA_KNOWLEDGE = [
     "airtable",
     "postman"
   ],
-  "text": "Naveen is a SaaS Implementation and AI Workflow Automation Specialist with nearly four years of healthcare SaaS implementation experience at Bolt Healthcare (August 2022–May 2026). He configured intake workflows, conditional forms, data mappings, document generation, eSignature routing, UAT/QA and client handoffs. He builds personal automation and data-extraction projects using Make, Zapier, n8n, HubSpot and Apify. Opility is his independent consulting/project brand."
+  "text": "Naveen is a SaaS Implementation and AI Workflow Automation Specialist with nearly four years of healthcare SaaS implementation experience at Bolt Healthcare (August 2022–May 2026). 35+ client accounts supported through onboarding and configuration. He configured intake workflows, conditional forms, data mappings, document generation, eSignature routing, UAT/QA and client handoffs. Standardized intake templates, field-mapping checks and UAT checklists helped catch configuration issues earlier, reduce rework and streamline go-live handoffs. He builds personal automation and data-extraction projects using Make, Zapier, n8n, HubSpot and Apify. Opility is his independent consulting/project brand."
 },
   {
     "keywords": [
@@ -61,7 +61,7 @@ export const ELLA_KNOWLEDGE = [
     "keywords": [
       "bolt"
     ],
-    "text": "Bolt Healthcare: SaaS Implementation Specialist. Site dates: Aug 2022 – May 2026. SaaS Implementation: Supported healthcare SaaS configuration and digital intake workflows for agency clients, translating requirements into configurable onboarding processes. Form Logic & Data Mapping: Configured dynamic forms, conditional visibility, dropdown constraints and field validation across intake and referral workflows. Document Automation & eSignatures: Configured document generation, mapped form tokens to regulatory PDFs and set up multi-party eSignature routing. QA, UAT & Defect Triage: Performed functional validation, QA/UAT and regression checks on forms and mapped outputs; investigated defects and coordinated fixes through Basecamp. SOPs & Governance: Created configuration guidance and validation documentation; supported platform settings and helped colleagues troubleshoot workflow issues. Page: https://naveensharma.net/intake-builder-demo"
+    "text": "Bolt Healthcare: SaaS Implementation Specialist. Site dates: Aug 2022 – May 2026. 35+ client accounts supported through onboarding and configuration. Configured end-to-end healthcare SaaS intake workflows, custom fields, conditional visibility, dropdown constraints and field validation. Mapped form data into generated documents and configured multi-party eSignature routing and automated notifications. Executed data mapping checks, UAT/QA and regression testing; troubleshot issues between non-technical client users and engineering teams through Basecamp. Standardized intake templates, field-mapping checks and UAT checklists to catch configuration issues earlier, reduce rework and streamline client go-live handoffs. Page: https://naveensharma.net/intake-builder-demo"
   },
   {
     "keywords": [
@@ -95,7 +95,7 @@ export const ELLA_KNOWLEDGE = [
       "inquiry",
       "router"
     ],
-    "text": "Customer Inquiry Router — personal workflow architecture using Gmail, filtering, JavaScript logic, Claude classification, priority paths, email actions and HubSpot CRM. The public case study presents the system design and source; quantified operational impact is a measurement placeholder. Source: https://github.com/naveensharmatech/customer-inquiry-router-zapier."
+    "text": "Customer Inquiry Router — personal workflow architecture using Gmail, filtering, JavaScript logic, Claude classification, priority paths, email actions and HubSpot CRM. The public case study presents the system design and source. Reported case-study outcomes: approximately 98% less manual triage, initial acknowledgment reduced from about 24 hours to about 5 minutes, and lead capture increased from 60% to 100%; these are reported project figures, not independently audited telemetry. Source: https://github.com/naveensharmatech/customer-inquiry-router-zapier."
   },
   {
     "keywords": [
@@ -103,7 +103,7 @@ export const ELLA_KNOWLEDGE = [
       "lead",
       "generator"
     ],
-    "text": "B2B Lead Generator — Data extraction · Published product. A published Apify actor for discovering businesses and structuring publicly available company contact data. Stack: Apify, Crawlee, Node.js. https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones"
+    "text": "B2B Lead Generator — Data extraction · Published product. A published Apify actor for discovering businesses and structuring publicly available company contact data. 50+ records per run; estimated time saved: ~30 minutes per batch compared with manual research. Stack: Apify, Crawlee, Node.js. https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones"
   },
   {
     "keywords": [
@@ -112,7 +112,7 @@ export const ELLA_KNOWLEDGE = [
       "lead",
       "extractor"
     ],
-    "text": "Shopify Store Lead Extractor — Data extraction · Published product. A published actor that gathers public store details and organizes them for research workflows. Stack: Python, Apify, BeautifulSoup. https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps"
+    "text": "Shopify Store Lead Extractor — Data extraction · Published product. A published actor that gathers public store details and organizes them for research workflows. 50+ stores per run; estimated time saved: ~40 minutes per batch compared with manual research. Stack: Python, Apify, BeautifulSoup. https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps"
   },
   {
     "keywords": [
@@ -179,14 +179,14 @@ export const ELLA_KNOWLEDGE = [
       "implementation",
       "integration"
     ],
-    "text": "SaaS implementation & integration: Configure intake workflows, map fields, and connect systems around agency requirements. Skills: SaaS Implementation, System Configuration, Data Mapping & Schema Design, REST APIs. Context: Bolt Healthcare"
+    "text": "SaaS implementation & integration: Configure intake workflows, map fields, and connect systems around operational requirements. Skills: SaaS Implementation, System Configuration, Data Mapping & Schema Design, REST APIs. Context: Bolt Healthcare"
   },
   {
     "keywords": [
       "workflow",
       "validation"
     ],
-    "text": "Workflow QA & validation: Test forms, dropdowns, mappings, and document outputs; track defects before handoff. Skills: Quality Assurance (QA/UAT), Functional Testing, Regression Testing, Defect Management. Context: Bolt Healthcare & QA learning"
+    "text": "Workflow QA & validation: Test forms, dropdowns, mappings, and document outputs; track defects before handoff. Skills: Quality Assurance (QA/UAT), Functional Testing, Regression Testing, Defect Management. Context: Bolt Healthcare · completed QA certification"
   },
   {
     "keywords": [
