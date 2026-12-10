@@ -116,8 +116,8 @@ export default function App() {
           <div className="hidden items-center gap-3 xl:flex">
             <a href="https://www.linkedin.com/in/naveensharmatech" target="_blank" rel="noreferrer" className="justify-center rounded-full p-2 text-muted hover:bg-surface" aria-label="LinkedIn"><Linkedin size={18}/></a>
             <div className="grid w-64 shrink-0 grid-cols-2 gap-2">
-              <a href="/Naveen_Sharma_CV.pdf" className="flex min-h-11 min-w-0 items-center justify-center gap-1 rounded-full bg-[#172321] px-2 py-2 text-sm font-semibold text-white hover:bg-[#30443e]">English CV <ArrowUpRight size={15}/></a>
-              <a href="/Naveen_Sharma_CV_HE.pdf" lang="he" dir="rtl" className="flex min-h-11 min-w-0 items-center justify-center gap-1 rounded-full bg-[#172321] px-2 py-2 text-sm font-semibold text-white hover:bg-[#30443e]">קורות חיים <ArrowUpRight size={15}/></a>
+              <a href="/cv.html" className="flex min-h-11 min-w-0 items-center justify-center gap-1 rounded-full bg-[#172321] px-2 py-2 text-sm font-semibold text-white hover:bg-[#30443e]">English CV <ArrowUpRight size={15}/></a>
+              <a href="/cv-he.html" lang="he" dir="rtl" className="flex min-h-11 min-w-0 items-center justify-center gap-1 rounded-full bg-[#172321] px-2 py-2 text-sm font-semibold text-white hover:bg-[#30443e]">קורות חיים <ArrowUpRight size={15}/></a>
             </div>
           </div>
           <button ref={mobileMenuButtonRef} type="button" aria-controls="mobile-navigation" className="shrink-0 rounded-lg p-3 xl:hidden" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} onClick={() => { setMenuOpen(!menuOpen); setMobileExpertiseOpen(false); }}>{menuOpen ? <X/> : <Menu/>}</button>
@@ -134,8 +134,8 @@ export default function App() {
           <a href="#about" onClick={closeMobileMenu} className="rounded-lg px-3 py-3 text-sm hover:bg-white">About</a>
           <a href="#contact" onClick={closeMobileMenu} className="rounded-lg px-3 py-3 text-sm hover:bg-white">Contact</a>
           <div className="mt-2 grid grid-cols-2 gap-3" aria-label="Résumé links">
-            <a href="/Naveen_Sharma_CV.pdf" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">English CV</a>
-            <a lang="he" dir="rtl" href="/Naveen_Sharma_CV_HE.pdf" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">קורות חיים</a>
+            <a href="/cv.html" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">English CV</a>
+            <a lang="he" dir="rtl" href="/cv-he.html" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">קורות חיים</a>
           </div>
         </nav>
       </header>
@@ -155,8 +155,8 @@ export default function App() {
             <section aria-labelledby="resume-title" className="mt-7 rounded-2xl border border-ink/10 bg-surface p-5">
               <h2 id="resume-title" className="text-sm font-semibold">View résumé</h2>
               <div className="mt-3 grid w-full grid-cols-2 gap-3">
-                <a href="/Naveen_Sharma_CV.pdf" hrefLang="en" className="flex w-full min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">English CV <ArrowUpRight size={15}/></a>
-                <a href="/Naveen_Sharma_CV_HE.pdf" hrefLang="he" lang="he" dir="rtl" className="flex w-full min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">קורות חיים <ArrowUpRight size={15}/></a>
+                <a href="/cv.html" hrefLang="en" className="flex w-full min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">English CV <ArrowUpRight size={15}/></a>
+                <a href="/cv-he.html" hrefLang="he" lang="he" dir="rtl" className="flex w-full min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">קורות חיים <ArrowUpRight size={15}/></a>
               </div>
             </section>
 
@@ -259,8 +259,8 @@ seat_count: 25`}</pre>
                 </div>
                 <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Résumé links">
                   <div className="grid grid-cols-2 gap-3">
-                    <a href="/Naveen_Sharma_CV.pdf" className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">English CV <ArrowUpRight size={15} className="shrink-0"/></a>
-                    <a href="/Naveen_Sharma_CV_HE.pdf" lang="he" dir="rtl" className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">קורות חיים <ArrowUpRight size={15} className="shrink-0"/></a>
+                    <a href="/cv.html" className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">English CV <ArrowUpRight size={15} className="shrink-0"/></a>
+                    <a href="/cv-he.html" lang="he" dir="rtl" className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">קורות חיים <ArrowUpRight size={15} className="shrink-0"/></a>
                   </div>
                 </div>
               </div>
