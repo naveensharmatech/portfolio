@@ -44,7 +44,7 @@ export const ELLA_KNOWLEDGE = [
     "airtable",
     "postman"
   ],
-  "text": "Naveen builds with no-code tools and AI assistance. His portfolio and Opility websites were created with help from Claude, ChatGPT/Codex and Gemini, with Antigravity used later. He is learning WhatsApp chatbot building and expanding agent/app development through experiments. He has developed Zapier skills and is growing capabilities with Make, n8n, HubSpot, Salesforce, Airtable and Postman. Ongoing learning includes Microsoft Learn, Google Skills, OpenAI Academy, Anthropic Academy and other listed platforms. Some experiments are unfinished; do not invent working deployments or label every listed platform expert-level. Courses remain in Qualifications; the About story focuses on practical skills and projects."
+  "text": "Naveen is a SaaS Implementation and AI Workflow Automation Specialist with nearly four years of healthcare SaaS implementation experience at Bolt Healthcare (August 2022–May 2026). He configured intake workflows, conditional forms, data mappings, document generation, eSignature routing, UAT/QA and client handoffs. He builds personal automation and data-extraction projects using Make, Zapier, n8n, HubSpot and Apify. Opility is his independent consulting/project brand."
 },
   {
     "keywords": [
@@ -95,7 +95,7 @@ export const ELLA_KNOWLEDGE = [
       "inquiry",
       "router"
     ],
-    "text": "Customer Inquiry Router — documented personal Zapier prototype, currently inactive after trial expiry. Screenshots show Gmail, filtering, JavaScript, three routing paths, email actions and HubSpot contact creation. Documentation describes Claude integration, but current classification behavior and successful runs were not independently verified. Source: https://github.com/naveensharmatech/customer-inquiry-router-zapier . Additional personal experiments at https://naveensharma.net/#zapier-experiments cover an Email Assistant design (missing AI steps and mapping/account warnings), Social Media AI Chatbot configuration (responses unverified), and a draft Gmail-to-Slack assistant. These demonstrate learning and configuration scope, not production deployments or additional credentials."
+    "text": "Customer Inquiry Router — personal workflow architecture using Gmail, filtering, JavaScript logic, Claude classification, priority paths, email actions and HubSpot CRM. The public case study presents the system design and source; quantified operational impact is a measurement placeholder. Source: https://github.com/naveensharmatech/customer-inquiry-router-zapier."
   },
   {
     "keywords": [
@@ -220,7 +220,7 @@ export const ELLA_KNOWLEDGE = [
       "zapier",
       "certificate"
     ],
-    "text": "Certifications: Zapier Academy — completed learning paths (AI Builder · MCP · Account Admin Essentials; Completed); QA Manual & Automation (Smart College and Great Learning Academy; Completed); JSM Fundamentals with AI (Atlassian; Completed); AI Tools Workshop (be10x; Completed); Customer Relationship Management (HP LIFE; Completed). https://naveensharma.net/#qualifications"
+    "text": "Certifications: Zapier Academy — AI Builder, MCP and Account Admin Essentials (completed); QA Manual & Automation (Smart College and Great Learning Academy; completed); JSM Fundamentals with AI (Atlassian; completed). Education: Bachelor of Computer Applications, Amity University Online, CGPA 7.62/10, First Division."
   },
   {
     "keywords": [
@@ -230,7 +230,7 @@ export const ELLA_KNOWLEDGE = [
       "course",
       "academy"
     ],
-    "text": "Currently Learning: Make Academy · n8n Academy · HubSpot (Automation and CRM; In progress); OpenAI · Anthropic · Postman (AI tools and API testing; In progress); Airtable · Salesforce · Asana (Business platforms; In progress); Microsoft Learn · GitHub Learn · Google Skills · Coursera (Continuing professional development; In progress). https://naveensharma.net/#qualifications"
+    "text": "Core stack: Make, Zapier, n8n, OpenAI / LLM APIs, Apify, REST APIs, webhooks, JSON parsing, data mapping and validation, HubSpot, Jira Service Management, client onboarding and UAT / QA testing."
   },
   {
     "keywords": [
@@ -283,7 +283,7 @@ export const ELLA_KNOWLEDGE = [
       "english",
       "israel"
     ],
-    "text": "Based in Be’er Sheva, Israel. Hindi native, English professional, Hebrew conversational. Open to remote roles that hire in Israel, suitable Israel hybrid roles, B2B contracts, freelance/project work. Target areas: AI/workflow automation, SaaS implementation, technical onboarding and integration support."
+    "text": "Based in Be’er Sheva, Israel. Hindi native, English professional, Hebrew conversational. Based in Israel; available for remote, hybrid and B2B contract roles. Target areas: AI/workflow automation, SaaS implementation, technical onboarding and integration support."
   },
   {
     "keywords": [
