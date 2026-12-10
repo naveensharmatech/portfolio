@@ -12,6 +12,13 @@ assert(!app.includes('Currently Learning'));
 assert(!app.includes('Inactive prototype'));
 assert(!app.includes('trial expiry'));
 assert(app.indexOf('id="experience"') < app.indexOf('id="projects"'), 'Experience must precede personal projects.');
+assert(!app.includes('[X'), 'Public portfolio UI must not expose unfilled metric placeholders.');
+assert(app.includes('35+ client accounts supported'), 'Bolt client-account scope must be stated.');
+assert(app.includes('50+ records per run') && app.includes('~30 minutes saved per batch'), 'Lead generator impact must use supplied figures.');
+assert(app.includes('50+ stores per run') && app.includes('~40 minutes saved per batch'), 'Shopify extractor impact must use supplied figures.');
+const lock=JSON.parse(read('package-lock.json'));
+assert(lock.packages['node_modules/minimatch']?.version === '11.0.10', 'minimatch must be on patched 11.0.10 or later before CI audit.');
+
 assert(!knowledge.includes('Currently Learning') && !knowledge.includes('HP LIFE') && !knowledge.includes('trial expiry'), 'Retired learning and trial-status copy must not ship.');
 assert(!knowledge.includes('do not describe him as a classroom teacher'), 'Avoid contradictory Shivam role directives.');
 for(const path of ['src/App.jsx','data/ella-knowledge.js','docs/career/experience-source-of-truth.md','public/cv.html','public/intake-builder-demo.html']) {
