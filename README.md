@@ -38,10 +38,10 @@ I contribute requirements, workflow logic, configuration, design decisions, trou
 | --- | --- | --- |
 | [Personal portfolio & Ella](https://naveensharma.net/) | This React website, interactive demonstrations and Ella, my personal site assistant | Website available; live AI depends on provider configuration |
 | [Intake & Mapping Workbench](https://naveensharma.net/intake-builder-demo) | Sample-data forms, conditional fields, validation, signatures and mapped document output | Interactive demonstration |
-| [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | JavaScript classification, routing documentation and Gmail/HubSpot workflow examples | Reference code; external Zap inactive after trial expiry |
+| [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail intake, filtering, structured classification logic, priority routing and HubSpot/email actions | Architecture and source walkthrough; quantified impact pending baseline measurement |
 | [Automation & Agent Lab](https://naveensharma.net/#zapier-experiments) | Gmail acknowledgments, email-routing designs, chatbot configuration and assistant experiments | Working examples, drafts and concepts labelled individually |
 | [Opility](https://opility.com/) | My venture across AI, Dev, QA and Studio, including its business website assistant Ella | Under development |
-| [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | A proposed approach to normalizing records and transforming payloads | Concept; executable implementation not yet published |
+| [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Data normalization, validation, duplicate checks and structured output routing | Independent workflow project |
 
 The site also documents B2B and Shopify extraction projects, academic work and QA learning materials. Workflow-reference graphics are learning references, not claims that I built or deployed those workflows.
 
@@ -75,7 +75,7 @@ Ella is part of this codebase, not a separate repository. The assistant on Opili
 | Websites and delivery | React, Vite, GitHub and Cloudflare Pages |
 | Continuing development | Make, n8n, CRM platforms, assistants, agents and API testing |
 
-These tools reflect a mix of project use and ongoing learning. Code-based builds are AI-assisted; tool logos do not imply expert-level proficiency.
+The portfolio focuses on practical workflow implementation, SaaS configuration, API integration and QA. Tool familiarity is presented by category; no unsupported proficiency claims are made.
 
 ## ✨ Inside the current website
 
