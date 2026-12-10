@@ -13,6 +13,7 @@ assert(!app.includes('Inactive prototype'));
 assert(!app.includes('trial expiry'));
 assert(app.indexOf('id="experience"') < app.indexOf('id="projects"'), 'Experience must precede personal projects.');
 assert(!app.includes('[X'), 'Public portfolio UI must not expose unfilled metric placeholders.');
+assert(!read('src/RestoredContent.jsx').includes('const earlierProjects'), 'Retired earlier-project list must not remain in the active component bundle.');
 assert(app.includes('35+ client accounts supported'), 'Bolt client-account scope must be stated.');
 assert(app.includes('50+ records per run') && app.includes('~30 minutes saved per batch'), 'Lead generator impact must use supplied figures.');
 assert(app.includes('50+ stores per run') && app.includes('~40 minutes saved per batch'), 'Shopify extractor impact must use supplied figures.');
