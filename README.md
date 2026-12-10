@@ -39,7 +39,6 @@ I contribute requirements, workflow logic, configuration, design decisions, trou
 | [Personal portfolio & Ella](https://naveensharma.net/) | This React website, interactive demonstrations and Ella, my personal site assistant | Website available; live AI depends on provider configuration |
 | [Intake & Mapping Workbench](https://naveensharma.net/intake-builder-demo) | Sample-data forms, conditional fields, validation, signatures and mapped document output | Interactive demonstration |
 | [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail intake, filtering, structured classification logic, priority routing and HubSpot/email actions | Architecture and source walkthrough; quantified impact pending baseline measurement |
-| [Automation & Agent Lab](https://naveensharma.net/#zapier-experiments) | Gmail acknowledgments, email-routing designs, chatbot configuration and assistant experiments | Working examples, drafts and concepts labelled individually |
 | [Opility](https://opility.com/) | My venture across AI, Dev, QA and Studio, including its business website assistant Ella | Under development |
 | [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Data normalization, validation, duplicate checks and structured output routing | Independent workflow project |
 
