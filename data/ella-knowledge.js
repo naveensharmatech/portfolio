@@ -11,7 +11,7 @@ export const ELLA_KNOWLEDGE = [
     "make",
     "zapier"
   ],
-  "text": "The site includes a visual comparison of Zapier, n8n and Make and a Automation workflows, at a glance gallery at https://naveensharma.net/#workflow-references . Gallery subjects: appointment routing/reminders, AI lead routing (graphic credited to Hisham Sarwar), agent onboarding, social analytics reporting, Make order notifications, and Make Airtable routing. These are reference images for learning and exploration; do not present them as Naveen's deployed projects or successful runs. The separate Customer Inquiry Router is Naveen's published personal Zapier/Claude/HubSpot project; the site diagram summarizes its documented process."
+  "text": "Naveen's independent projects include the Customer Inquiry Router, B2B Lead Generator, Shopify Store Lead Extractor and SaaS Onboarding Request Mapper. Workflow case studies describe their architecture, stack, reliability considerations and available technical evidence. Visual references not built by Naveen are not presented as his deployments."
 },
 {
   "keywords": [
