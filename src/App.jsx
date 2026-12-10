@@ -1,6 +1,6 @@
 "use client";
 
-import { RestoredContent, EllaChat, Approach, AboutDetails, WorkflowGallery, ZapierExperiments } from "./RestoredContent";
+import { EllaChat, Approach, AboutDetails } from "./RestoredContent";
 
 import { useState, useEffect, useRef } from "react";
 import {
@@ -8,229 +8,29 @@ import {
   Github, Linkedin, Menu, Workflow, X, CircleUserRound, Mail,
 } from "lucide-react";
 
-const tools = [
-  {
-    "name": "Zapier",
-    "logo": "/tool-logos/zapier.svg"
-  },
-  {
-    "name": "Claude",
-    "logo": "/tool-logos/claude.svg"
-  },
-  {
-    "name": "HubSpot",
-    "logo": "/tool-logos/hubspot.svg"
-  },
-  {
-    "name": "GitHub",
-    "logo": "/tool-logos/github.svg"
-  },
-  {
-    "name": "Cloudflare",
-    "logo": "/tool-logos/cloudflare.svg"
-  },
-  {
-    "name": "Apify",
-    "logo": "/tool-logos/apify_logo.svg"
-  },
-  {
-    "name": "GitHub Copilot",
-    "logo": "/tool-logos/github-copilot.svg"
-  },
-  {
-    "name": "Google AI Studio",
-    "logo": "/tool-logos/google-aistudio.svg"
-  },
-  {
-    "name": "Basecamp",
-    "logo": "/tool-logos/basecamp.svg"
-  },
-  {
-    "name": "Make",
-    "logo": "/tool-logos/make-color.svg"
-  },
-  {
-    "name": "n8n",
-    "logo": "/tool-logos/n8n.svg"
-  },
-  {
-    "name": "Crawlee",
-    "logo": "/tool-logos/crawlee-logo.svg"
-  },
-  {
-    "name": "BeautifulSoup",
-    "logo": "/tool-logos/beautifulsoup.jpg"
-  },
-  {
-    "name": "ChatGPT",
-    "logo": "/tool-logos/openai.svg"
-  },
-  {
-    "name": "Google Gemini",
-    "logo": "/tool-logos/google-gemini.svg"
-  },
-  {
-    "name": "ElevenLabs",
-    "logo": "/tool-logos/elevenlabs.svg"
-  },
-  {
-    "name": "Gmail",
-    "logo": "/tool-logos/google-gmail.svg"
-  },
-  {
-    "name": "Jira",
-    "logo": "/tool-logos/jira.svg"
-  },
-  {
-    "name": "Google Workspace",
-    "logo": "/tool-logos/google-workspace.svg"
-  },
-  {
-    "name": "Canva",
-    "logo": "/tool-logos/canva.svg"
-  },
-  {
-    "name": "Postman",
-    "logo": "/tool-logos/postman.svg"
-  },
-  {
-    "name": "Firebase",
-    "logo": "/tool-logos/firebase.svg"
-  },
-  {
-    "name": "Python (AI-assisted)",
-    "logo": "/tool-logos/python.svg"
-  },
-  {
-    "name": "JavaScript (AI-assisted)",
-    "logo": "/tool-logos/javascript.svg"
-  },
-  {
-    "name": "Node.js (AI-assisted)",
-    "logo": "/tool-logos/nodejs.svg"
-  },
-  {
-    "name": "JSON",
-    "logo": "/tool-logos/json.svg"
-  }
+const skillGroups = [
+  { title: "Workflow & AI Automation", items: ["Make", "Zapier", "n8n", "OpenAI / LLM APIs", "Apify"] },
+  { title: "APIs & Data", items: ["REST APIs", "Webhooks", "JSON parsing", "Data mapping", "Validation"] },
+  { title: "SaaS & CRM Operations", items: ["HubSpot", "Jira Service Management", "Client onboarding", "UAT / QA testing", "eSignatures"] },
 ];
 
 const qualifications = [
-  {
-    "category": "Education",
-    "items": [
-      {
-        "title": "Bachelor of Computer Applications (BCA)",
-        "organization": "Amity University Online",
-        "status": "Completed"
-      }
-    ]
-  },
-  {
-    "category": "Certifications",
-    "items": [
-      {
-        "title": "Zapier Academy",
-        "organization": "AI Builder · MCP · Account Admin Essentials",
-        "status": "Completed"
-      },
-      {
-        "title": "QA Manual & Automation",
-        "organization": "Smart College · Great Learning Academy",
-        "status": "Completed",
-        "certificateGroup": "qa",
-        "certificateLabel": "QA Manual & Automation Certificates"
-      },
-      {
-        "title": "JSM Fundamentals with AI",
-        "organization": "Atlassian",
-        "status": "Completed",
-        "certificateGroup": "jira",
-        "certificateLabel": "Jira Expertise"
-      },
-      {
-        "title": "AI Tools Workshop",
-        "organization": "be10x",
-        "status": "Completed",
-        "certificateGroup": "ai",
-        "certificateLabel": "AI Tools Workshop Certificate"
-      },
-      {
-        "title": "Customer Relationship Management",
-        "organization": "HP LIFE · HP Foundation",
-        "status": "Completed",
-        "certificateGroup": "crm",
-        "certificateLabel": "CRM Certificate"
-      }
-    ]
-  },
-  {
-    "category": "Currently Learning",
-    "items": [
-      {
-        "title": "Make Academy · n8n Academy · HubSpot",
-        "organization": "Automation and CRM",
-        "status": "In progress"
-      },
-      {
-        "title": "OpenAI · Anthropic · Postman",
-        "organization": "AI tools and API testing",
-        "status": "In progress"
-      },
-      {
-        "title": "Airtable · Salesforce · Asana",
-        "organization": "Business platforms",
-        "status": "In progress"
-      },
-      {
-        "title": "Microsoft Learn · GitHub Learn · Google Skills · Coursera",
-        "organization": "Continuing professional development",
-        "status": "In progress"
-      }
-    ]
-  }
+  { category: "Certifications", items: [
+    { title: "Zapier Academy — AI Builder, MCP & Account Admin Essentials", organization: "Zapier · Completed", status: "Completed" },
+    { title: "JSM Fundamentals with AI", organization: "Atlassian · Completed", status: "Completed", certificateGroup: "jira", certificateLabel: "View Atlassian credentials" },
+    { title: "QA Manual & Automation", organization: "Smart College · Great Learning Academy", status: "Completed", certificateGroup: "qa", certificateLabel: "View QA certificates" },
+  ]},
+  { category: "Education", items: [
+    { title: "Bachelor of Computer Applications (BCA)", organization: "Amity University Online · CGPA 7.62/10 · First Division", status: "Completed" },
+  ]},
 ];
 
 const projects = [
-  {
-    number: "01",
-    type: "Workflow automation · Inactive prototype",
-    title: "Customer Inquiry Router",
-    description: "A documented Zapier prototype for classifying inquiries and routing CRM and email actions. Currently inactive following trial expiry; source and setup are available.",
-    stack: ["Zapier", "Claude API", "HubSpot", "JavaScript"],
-    href: "https://github.com/naveensharmatech/customer-inquiry-router-zapier",
-    linkLabel: "View source & setup",
-    workflowHref: "#inquiry-workflow",
-  },
-  {
-    number: "02",
-    type: "Data extraction · Published product",
-    title: "B2B Lead Generator",
-    description: "A published Apify actor for discovering businesses and structuring publicly available company contact data.",
-    stack: ["Apify", "Crawlee", "Node.js"],
-    linkLabel: "Open Apify actor",
-    href: "https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones",
-  },
-  {
-    number: "03",
-    type: "Data extraction · Published product",
-    title: "Shopify Store Lead Extractor",
-    description: "A published actor that gathers public store details and organizes them for research workflows.",
-    stack: ["Python", "Apify", "BeautifulSoup"],
-    linkLabel: "Open Apify actor",
-    href: "https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps",
-  },
-  {
-    number: "04",
-    type: "Workflow automation · Make",
-    title: "SaaS Onboarding Request Mapper",
-    description: "Built and functionally tested a Make webhook workflow that converts nested SaaS onboarding JSON into four named variables. Verified with a 25-seat synthetic request; provisioning is not part of this workflow.",
-    stack: ["Make", "Webhooks", "JSON mapping"],
-    href: "https://opility.com/projects/saas-onboarding-request-mapper",
-    linkLabel: "View verified workflow",
-  },
+  { number:"01", type:"AI-assisted workflow orchestration", title:"Customer Inquiry Router", problem:"Inbound enquiries can be delayed when teams manually review messages, decide priority and create CRM follow-ups.", architecture:"Gmail trigger → filtering → Claude classification / structured logic → priority paths → HubSpot contact action + email follow-up", stack:["Zapier","Claude API","HubSpot","Gmail","JavaScript"], reliability:"Documented routing logic separates priority paths and filters unwanted messages. Architecture and source are inspectable without a paid automation account.", impact:"Impact to quantify: [X minutes saved per enquiry] · [X% faster first response] · [X enquiries routed per week]. No measured outcome is claimed yet.", proof:"Workflow architecture and source repository", href:"https://github.com/naveensharmatech/customer-inquiry-router-zapier", proofHref:"https://github.com/naveensharmatech/customer-inquiry-router-zapier", linkLabel:"Inspect source & workflow" },
+  { number:"02", type:"Lead research & data extraction", title:"B2B Lead Generator", problem:"Manual company research and copying publicly available business details into prospecting sheets is repetitive and difficult to standardize.", architecture:"Apify actor input → business discovery / extraction → structured company records → export for prospect research", stack:["Apify","Crawlee","Node.js"], reliability:"Published actor provides a repeatable extraction interface and structured output. Validate target-specific coverage, deduplication and field completeness against each use case.", impact:"Impact to quantify: [X records researched per hour] · [X% reduction in manual research time] · [X qualified records per run].", proof:"Published Apify actor", href:"https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones", proofHref:"https://apify.com/opility/b2b-leads-scraper-1-5-1k-leads-emails-phones", linkLabel:"View published actor" },
+  { number:"03", type:"E-commerce data extraction", title:"Shopify Store Lead Extractor", problem:"Store research requires collecting and organizing public storefront information across multiple sites.", architecture:"Actor input → storefront discovery → public store details / catalog signals → structured research output", stack:["Apify","Python","BeautifulSoup"], reliability:"A published actor packages the extraction workflow. Output quality should be checked for missing fields, duplicate stores and site-specific markup changes before downstream use.", impact:"Impact to quantify: [X stores processed per run] · [X minutes saved per research batch].", proof:"Published Apify actor", href:"https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps", proofHref:"https://apify.com/opility/shopify-store-lead-extractor-emails-catalog-size-apps", linkLabel:"View published actor" },
+  { number:"04", type:"SaaS onboarding data transformation", title:"SaaS Onboarding Request Mapper", problem:"Nested onboarding payloads are harder to use downstream when key company, contact and subscription values are not normalized.", architecture:"Webhook request → nested JSON parsing → field mapping → four normalized variables", stack:["Make","Webhooks","JSON","Data mapping"], reliability:"Functionally tested with a 25-seat synthetic request. The recorded execution completed two modules with zero errors in 93 ms; it did not provision an account or represent a real customer.", impact:"Verified technical result: 2 modules · 0 errors · 93 ms on the documented synthetic test. Operational savings require a live baseline.", proof:"Workflow blueprint and shared scenario", href:"https://opility.com/projects/saas-onboarding-request-mapper", proofHref:"https://us2.make.com/public/shared-scenario/I3VIsZ2Uq7F/saa-s-onboarding-request-mapper", linkLabel:"Open case study" },
 ];
-
 const capabilities = [
   { icon: Bot, title: "AI & workflow automation", text: "Build practical automations and assistants that connect business processes.", source: "Projects & practical builds", skills: ["AI Automation","Workflow Automation","AI Agents","No-Code Development"] },
   { icon: Workflow, title: "SaaS implementation & integration", text: "Configure intake workflows, map fields, and connect systems around agency requirements.", source: "Bolt Healthcare", skills: ["SaaS Implementation","System Configuration","Data Mapping & Schema Design","REST APIs"] },
@@ -343,14 +143,14 @@ export default function App() {
       <main id="main-content" tabIndex={-1}>
         <section aria-labelledby="hero-title" className="portfolio-frame grid gap-10 pb-20 pt-14 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,.85fr)] lg:items-center lg:gap-14">
           <div className="min-w-0">
-            <p className="mb-7 max-w-2xl text-sm font-semibold leading-6 text-[#52615c]">AI Automation &amp; Integration Expert | SaaS Implementation Specialist | Optimizing Enterprise Operations</p>
-            <h1 id="hero-title" className="hero-image-title">Turning Curiosity Into <span>Practical AI Solutions.</span></h1>
-            <h2 className="mt-8 text-2xl font-semibold">From first enquiry to signed intake</h2>
-            <p className="mt-3 max-w-2xl text-lg leading-8 text-[#52615c]">At Bolt Healthcare, I worked as an employee inside their existing intake platform—configuring form fields, mapping where submitted data goes, and testing eSignature routing from start to finish. Through Opility, I use that same hands-on configuration and QA approach to help small service teams connect the tools they already use.</p>
-            <p className="mt-3 max-w-2xl text-base leading-7 text-[#52615c]">If someone on your team still copies form submissions into a tracker or chases colleagues to find out who followed up, that’s a good starting point for a pilot.</p>
+            <p className="mb-7 max-w-2xl text-sm font-semibold leading-6 text-[#52615c]">SaaS Implementation &amp; AI Workflow Automation Specialist</p>
+            <h1 id="hero-title" className="hero-image-title">SaaS Implementation &amp; AI Workflow Automation Specialist</h1>
+            <h2 className="mt-6 max-w-3xl text-xl font-semibold leading-8">Nearly 4 years configuring B2B SaaS onboarding, API/webhook integrations and automated CRM workflows (Make, Zapier, n8n, HubSpot) to reduce manual operations and accelerate client go-live.</h2>
+            <p className="mt-3 max-w-2xl text-lg leading-8 text-[#52615c]">I translate operational requirements into configured SaaS workflows: intake forms, conditional logic, data mapping, document generation, eSignatures and tested handoffs. My focus is practical delivery—making systems easier for teams to use, validate and support.</p>
+            <p className="mt-3 max-w-2xl text-base leading-7 text-[#52615c]">Based in Israel | Available for Remote, Hybrid, or B2B Contract Roles</p>
             <div className="mt-7 flex flex-wrap items-center gap-4">
-              <a href="https://opility.com/contact?subject=Intake%20and%20handoff%20implementation" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Book an Intake Implementation Pilot <ArrowRight size={16} aria-hidden="true"/></a>
-              <a href="https://opility.com/case-studies/healthcare-workflow-configuration" className="text-sm font-semibold underline underline-offset-4">Read my anonymized intake and workflow QA case study</a>
+              <a href="mailto:contact@naveensharma.net" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Contact Me <ArrowRight size={16} aria-hidden="true"/></a>
+              <a href="#projects" className="text-sm font-semibold underline underline-offset-4">View Production Workflows</a>
             </div>
             <section aria-labelledby="resume-title" className="mt-7 rounded-2xl border border-ink/10 bg-surface p-5">
               <h2 id="resume-title" className="text-sm font-semibold">View résumé</h2>
@@ -364,15 +164,29 @@ export default function App() {
           <figure className="mx-auto w-full max-w-3xl overflow-hidden rounded-[2rem] border border-[#172321]/10 bg-white">
             <img src="/images/naveen-ai-builder-480.webp" srcSet="/images/naveen-ai-builder-480.webp 480w, /images/naveen-ai-builder-768.webp 768w, /images/naveen-ai-builder-1254.webp 1254w" sizes="(min-width: 1850px) 768px, (min-width: 1024px) 40vw, (min-width: 840px) 768px, calc(100vw - 40px)" alt="Illustration of Naveen connecting an inquiry, AI processing, routing and a CRM, surrounded by workflow and SaaS tools." width="1254" height="1254" fetchPriority="high" className="aspect-square w-full object-contain"/>
             <figcaption className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
-              <div className="flex items-center gap-3"><img src="/profile-canva.png" alt="Naveen Sharma" width="40" height="40" className="h-10 w-10 rounded-full object-cover"/><div><p className="text-sm font-semibold">Ideas. Systems. Possibilities.</p></div></div>
+              <div className="flex items-center gap-3"><img src="/profile-canva.png" alt="Naveen Sharma" width="40" height="40" className="h-10 w-10 rounded-full object-cover"/><div><p className="text-sm font-semibold">SaaS delivery · Workflow automation · Operational QA</p></div></div>
               <a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold">Opility <ArrowUpRight size={15}/></a>
             </figcaption>
           </figure>
         </section>
 
+        <section id="experience" tabIndex={-1} className="border-y border-ink/10 bg-surface py-16 sm:py-20">
+          <div className="portfolio-frame">
+            <p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Experience</p>
+            <h2 className="mt-4 text-4xl font-semibold tracking-tight">SaaS implementation experience</h2>
+            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+              {[
+                {"demoHref":"/intake-builder-demo","demoLabel":"Try intake & mapping demo","company":"Bolt Healthcare","role":"SaaS Implementation Specialist","context":"Aug 2022 – May 2026","points":["SaaS Implementation: Translated client onboarding requirements into configured healthcare SaaS intake workflows, reducing manual setup friction and supporting a consistent path to go-live.","Form Logic & Data Mapping: Configured end-to-end intake forms, custom fields, conditional visibility, dropdown constraints and field validation across intake and referral workflows.","Document Automation & eSignatures: Mapped form data into generated documents and configured multi-party eSignature routing and automated notifications.","QA, UAT & Defect Triage: Executed data mapping checks, UAT/QA and regression testing; troubleshot issues between non-technical client users and engineering teams through Basecamp.","SOPs & Governance: Created configuration guidance and validation documentation, supported user onboarding and training, and delivered structured handoffs to reduce friction after implementation."]},
+{"demoHref":"/manufacturing-demo","demoLabel":"Explore manufacturing demo","company":"Vishay Intertechnology, Inc.","role":"Technical Operator (Process Operations & Quality Control)","context":"Nov 2021 – May 2022 · 7 mos · Be'er Sheva, South District, Israel","points":["Precision Machine Operations: Operated chip-resistor manufacturing equipment in a cleanroom environment and checked machine settings according to production procedures.","Quality Control & Component Inspection: Checked component quality at production stages and reported discrepancies for follow-up.","Traceability & Compliance Logging: Maintained operational and quality records to support production traceability.","Process Adherence & Defect Escalation: Followed standard operating procedures and escalated equipment or material issues to the relevant team.","Cleanroom Governance: Followed cleanroom and equipment-handling procedures and recorded relevant issues for shift handover."]},
+{"demoHref":"/institute-demo","demoLabel":"View academy experience","company":"Shivam Institute for Vocational Trainings","role":"Franchise Owner & Technical Operations Lead","context":"Aug 2012 – Sep 2015 · 3 yrs 2 mos · India","points":["Center Operations & Business Governance: Managed a vocational computer-training franchise branch, including enrollment, fees, schedules and day-to-day operations.","IT Infrastructure & Lab Systems: Maintained computer-lab resources, organized software and equipment setup, and resolved technical problems.","Technical Curriculum & Training Delivery: Taught computer-course modules and coordinated classes and training activities.","Quality Standards & Regulatory Compliance: Organized administrative records and course-related documentation for the branch.","Student Lifecycle & Service Delivery: Handled student inquiries, enrollment and advising, parent meetings and local marketing."]},
+              ].map(({ company, role, context, points, demoHref, demoLabel }) => <article key={company} className="rounded-3xl border border-[#172321]/10 bg-[#f6f7f4] p-6"><p className="text-sm font-semibold text-[#5c6d65]">{company}</p><h3 className="mt-2 text-xl font-semibold">{role}</h3><p className="mt-3 text-xs leading-6 text-[#52615c]">{context}</p><ul className="mt-5 space-y-3">{points.map(point => <li key={point} className="border-t border-[#172321]/10 pt-3 text-sm leading-6 text-[#52615c]">{point}</li>)}</ul><a href={demoHref} className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">{demoLabel} <ArrowUpRight size={16}/></a></article>)}
+            </div>
+          </div>
+        </section>
+
         <section id="projects" tabIndex={-1} className="portfolio-frame py-16 md:py-32">
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-6"><div><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Selected work</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Projects you can inspect.</h2></div><p className="max-w-md text-sm leading-6 text-[#52615c]">Public builds and published products. Client work is described at a high level to respect privacy.</p><a href="#workflow-references" className="inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">Explore workflow gallery <ArrowDown size={16}/></a></div>
-          <div className="grid gap-4 min-[1600px]:grid-cols-2">{projects.map(project => <article key={project.number} className="grid gap-5 rounded-3xl border border-ink/10 bg-surface p-6 transition motion-safe:hover:-translate-y-0.5 hover:shadow-lg md:grid-cols-[70px_minmax(0,1fr)_auto] md:items-center md:p-8"><span className="text-sm font-semibold text-subtle">{project.number}</span><div><p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">{project.type}</p><h3 className="mt-2 text-2xl font-semibold">{project.title}</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{project.description}</p><div className="mt-4 flex flex-wrap gap-2">{project.stack.map(item => <span key={item} className="rounded-full bg-soft px-3 py-1 text-xs text-muted">{item}</span>)}</div></div><div className="flex flex-wrap gap-4 md:flex-col">{project.workflowHref && <a href={project.workflowHref} aria-label={`Inspect workflow: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">Inspect workflow <ArrowDown size={16}/></a>}<a href={project.href} target="_blank" rel="noreferrer" aria-label={`${project.linkLabel}: ${project.title}`} className="inline-flex items-center gap-2 text-sm font-semibold">{project.linkLabel} <ArrowUpRight size={16}/></a></div></article>)}</div>
+          <div className="mb-12 flex flex-wrap items-end justify-between gap-6"><div><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Selected work</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Production case studies</h2></div><p className="max-w-md text-sm leading-6 text-[#52615c]">Business problem, system architecture, reliability considerations and available proof—without relying on a live paid automation account.</p><a href="#workflow-references" className="inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">Explore workflow gallery <ArrowDown size={16}/></a></div>
+          <div className="grid gap-5">{projects.map(project => <article key={project.number} className="rounded-3xl border border-ink/10 bg-surface p-6 md:p-8"><div className="flex flex-wrap items-start justify-between gap-3"><div><p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">{project.type}</p><h3 className="mt-2 text-2xl font-semibold">{project.title}</h3></div><span className="text-sm font-semibold text-subtle">CASE {project.number}</span></div><div className="mt-6 grid gap-5 lg:grid-cols-2"><div><h4 className="text-sm font-semibold">Business problem</h4><p className="mt-2 text-sm leading-6 text-muted">{project.problem}</p><h4 className="mt-5 text-sm font-semibold">System architecture</h4><p className="mt-2 rounded-xl bg-soft p-4 text-sm leading-7 text-ink">{project.architecture}</p><div className="mt-4 flex flex-wrap gap-2">{project.stack.map(item => <span key={item} className="rounded-full bg-soft px-3 py-1 text-xs text-muted">{item}</span>)}</div></div><div><h4 className="text-sm font-semibold">Reliability &amp; edge cases</h4><p className="mt-2 text-sm leading-6 text-muted">{project.reliability}</p><h4 className="mt-5 text-sm font-semibold">Operational impact</h4><p className="mt-2 text-sm leading-6 text-muted">{project.impact}</p><div className="mt-5 rounded-2xl border border-dashed border-ink/20 bg-canvas p-4"><p className="text-xs font-semibold uppercase tracking-wide text-subtle">Visual proof</p><p className="mt-1 text-sm text-muted">{project.proof}</p><a href={project.proofHref} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4">Inspect architecture / evidence <ArrowUpRight size={15}/></a></div></div></div><a href={project.href} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-white">{project.linkLabel} <ArrowUpRight size={16}/></a></article>)}</div>
           <section id="make-scenario-evidence" className="mt-8 space-y-5 rounded-3xl border border-ink/10 bg-surface p-6" aria-labelledby="make-scenario-evidence-title">
   <h3 id="make-scenario-evidence-title">Make Workflow Blueprint &amp; Verified Execution Results</h3>
   <p className="text-sm leading-6 text-muted">Original Make.com workflow configuration and independently verified execution data. The blueprint establishes the module design; the execution record verifies the JSON transformation.</p>
@@ -395,40 +209,13 @@ seat_count: 25`}</pre>
   </div>
  </section>
           <section id="demos" aria-labelledby="demos-title" className="mt-14 scroll-mt-24"><h3 id="demos-title" className="text-2xl font-semibold tracking-tight">Explore the work firsthand.</h3><p className="mt-3 text-sm leading-6 text-[#52615c]">Try sample-data demonstrations or explore the academy experience. Project source, documents and Apify products have separate links.</p><div className="mt-6 grid gap-4 lg:grid-cols-3">{[{title:"Intake & Mapping Workbench",text:"Fill sample fields, test mappings and inspect a populated document.",href:"/intake-builder-demo",label:"Launch interactive demo"},{title:"Manufacturing Shift Handoff",text:"Load a sample shift and generate a validated handoff summary.",href:"/manufacturing-demo",label:"Launch interactive demo"},{title:"Academy Operations",text:"Explore my institute responsibilities and academy photo gallery.",href:"/institute-demo",label:"Explore experience gallery"}].map(item => <article key={item.href} className="flex flex-col rounded-3xl border border-[#172321]/10 bg-white p-6"><h4 className="text-xl font-semibold">{item.title}</h4><p className="mt-3 flex-1 text-sm leading-6 text-[#52615c]">{item.text}</p><a href={item.href} aria-label={`${item.label}: ${item.title}`} className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">{item.label} <ArrowUpRight size={16}/></a></article>)}</div></section>
-          <RestoredContent />
-          <ZapierExperiments />
-          <WorkflowGallery />
         </section>
 
-        <section id="experience" tabIndex={-1} className="border-y border-ink/10 bg-surface py-16 sm:py-20">
-          <div className="portfolio-frame">
-            <p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Experience</p>
-            <h2 className="mt-4 text-4xl font-semibold tracking-tight">Grounded in delivery.</h2>
-            <div className="mt-10 grid gap-5 lg:grid-cols-3">
-              {[
-                {"demoHref":"/intake-builder-demo","demoLabel":"Try intake & mapping demo","company":"Bolt Healthcare","role":"SaaS Implementation Specialist","context":"Aug 2022 – May 2026","points":["SaaS Implementation: Supported healthcare SaaS configuration and digital intake workflows for agency clients, translating requirements into configurable onboarding processes.","Form Logic & Data Mapping: Configured dynamic forms, conditional visibility, dropdown constraints and field validation across intake and referral workflows.","Document Automation & eSignatures: Configured document generation, mapped form tokens to regulatory PDFs and set up multi-party eSignature routing.","QA, UAT & Defect Triage: Performed functional validation, QA/UAT and regression checks on forms and mapped outputs; investigated defects and coordinated fixes through Basecamp.","SOPs & Governance: Created configuration guidance and validation documentation; supported platform settings and helped colleagues troubleshoot workflow issues."]},
-{"demoHref":"/manufacturing-demo","demoLabel":"Explore manufacturing demo","company":"Vishay Intertechnology, Inc.","role":"Technical Operator (Process Operations & Quality Control)","context":"Nov 2021 – May 2022 · 7 mos · Be'er Sheva, South District, Israel","points":["Precision Machine Operations: Operated chip-resistor manufacturing equipment in a cleanroom environment and checked machine settings according to production procedures.","Quality Control & Component Inspection: Checked component quality at production stages and reported discrepancies for follow-up.","Traceability & Compliance Logging: Maintained operational and quality records to support production traceability.","Process Adherence & Defect Escalation: Followed standard operating procedures and escalated equipment or material issues to the relevant team.","Cleanroom Governance: Followed cleanroom and equipment-handling procedures and recorded relevant issues for shift handover."]},
-{"demoHref":"/institute-demo","demoLabel":"View academy experience","company":"Shivam Institute for Vocational Trainings","role":"Franchise Owner & Technical Operations Lead","context":"Aug 2012 – Sep 2015 · 3 yrs 2 mos · India","points":["Center Operations & Business Governance: Managed a vocational computer-training franchise branch, including enrollment, fees, schedules and day-to-day operations.","IT Infrastructure & Lab Systems: Maintained computer-lab resources, organized software and equipment setup, and resolved technical problems.","Technical Curriculum & Training Delivery: Taught computer-course modules and coordinated classes and training activities.","Quality Standards & Regulatory Compliance: Organized administrative records and course-related documentation for the branch.","Student Lifecycle & Service Delivery: Handled student inquiries, enrollment and advising, parent meetings and local marketing."]},
-              ].map(({ company, role, context, points, demoHref, demoLabel }) => <article key={company} className="rounded-3xl border border-[#172321]/10 bg-[#f6f7f4] p-6"><p className="text-sm font-semibold text-[#5c6d65]">{company}</p><h3 className="mt-2 text-xl font-semibold">{role}</h3><p className="mt-3 text-xs leading-6 text-[#52615c]">{context}</p><ul className="mt-5 space-y-3">{points.map(point => <li key={point} className="border-t border-[#172321]/10 pt-3 text-sm leading-6 text-[#52615c]">{point}</li>)}</ul><a href={demoHref} className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">{demoLabel} <ArrowUpRight size={16}/></a></article>)}
-            </div>
-          </div>
-        </section>
+
 
         <section id="tools" tabIndex={-1} className="portfolio-frame py-16 md:py-24">
-          <div className="mb-10"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Tools & Platforms</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">The stack behind the work.</h2></div>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5" aria-label="Tools and platforms I use">
-            {tools.map(tool => <li key={tool.name} className="flex min-h-[136px] flex-col items-center justify-center gap-4 rounded-2xl border border-[#172321]/10 bg-white px-3 py-5 text-center">
-              <div className="flex h-12 w-24 items-center justify-center"><img src={tool.logo} alt="" aria-hidden="true" width="80" height="48" loading="lazy" className="max-h-12 max-w-full object-contain" /></div>
-              <span className="text-sm font-medium leading-5 text-[#172321]">{tool.name}</span>
-            </li>)}
-          </ul>
-          <section aria-labelledby="platform-concepts-title" className="mt-8 overflow-hidden rounded-3xl border border-[#172321]/10 bg-white p-5 md:p-7">
-            <h3 id="platform-concepts-title" className="text-xl font-semibold">Zapier, n8n &amp; Make — visual concepts</h3>
-            <figure className="mt-6">
-              <a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" aria-label="Open automation platform comparison at full size"><img src="/images/automation-platform-concepts-640.webp" srcSet="/images/automation-platform-concepts-640.webp 640w, /images/automation-platform-concepts-1200.webp 1200w, /images/automation-platform-concepts-2000.webp 2000w" sizes="(min-width: 2100px) 2000px, 94vw" alt="Visual comparison of a Zapier Zap with triggers, paths and steps; an n8n workflow with nodes; and a Make scenario with modules and a router." width="2000" height="938" loading="lazy" className="h-auto w-full rounded-xl"/></a>
-              <figcaption className="mt-4 flex flex-wrap items-center justify-between gap-3"><p className="text-sm text-[#52615c]">A visual reference for the platforms I’m building with and learning.</p><a href="/images/automation-platform-concepts.png" target="_blank" rel="noreferrer" className="text-sm font-semibold underline underline-offset-4">View full-size comparison <ArrowUpRight size={14} className="inline"/></a></figcaption>
-            </figure>
-          </section>
+          <div className="mb-10"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Core technical &amp; operational stack</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Tools, integrations &amp; delivery.</h2></div>
+          <div className="grid gap-5 md:grid-cols-3">{skillGroups.map(group => <article key={group.title} className="rounded-3xl border border-[#172321]/10 bg-white p-6"><h3 className="text-lg font-semibold">{group.title}</h3><ul className="mt-5 flex flex-wrap gap-2">{group.items.map(item => <li key={item} className="rounded-full bg-[#f0f3ef] px-3 py-2 text-sm text-[#34443e]">{item}</li>)}</ul></article>)}</div>
         </section>
 
         <section id="capabilities" tabIndex={-1} className="bg-[#172321] py-16 text-white md:py-28">
@@ -437,7 +224,7 @@ seat_count: 25`}</pre>
         </section>
 
         <section id="qualifications" tabIndex={-1} className="portfolio-frame py-16 md:py-28">
-          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Learning through practice.</h2></div>
+          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Relevant credentials & education</h2></div>
           <div className="grid gap-5 md:grid-cols-3">
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
               <h3 className="mb-5 text-lg font-semibold">{category}</h3>
@@ -486,7 +273,7 @@ seat_count: 25`}</pre>
           </div>
         </section>
 
-        <section id="contact" tabIndex={-1} className="bg-[#c5f16b] py-16 text-slate-900 md:py-20"><div className="portfolio-frame flex flex-col justify-between gap-8 lg:flex-row lg:items-end"><div><p className="text-xs font-semibold uppercase tracking-[.22em]">Next step</p><h2 className="mt-4 max-w-2xl text-clamp-h2 font-semibold tracking-[-.04em] md:text-6xl">Have a role or workflow to discuss?</h2><p className="mt-5 max-w-xl text-sm leading-6">Open to remote roles that can hire in Israel, suitable local hybrid roles, B2B contracts and freelance projects.</p><a href="mailto:contact@naveensharma.net" className="mt-3 inline-flex break-all font-semibold underline underline-offset-4">contact@naveensharma.net</a></div><div className="flex flex-col items-start gap-3"><a href="mailto:contact@naveensharma.net" className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Get in touch <ArrowRight size={17}/></a><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#172321]/30 px-5 py-3 text-sm font-bold">Explore Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></div></section>
+        <section id="contact" tabIndex={-1} className="bg-[#c5f16b] py-16 text-slate-900 md:py-20"><div className="portfolio-frame flex flex-col justify-between gap-8 lg:flex-row lg:items-end"><div><p className="text-xs font-semibold uppercase tracking-[.22em]">Next step</p><h2 className="mt-4 max-w-2xl text-clamp-h2 font-semibold tracking-[-.04em] md:text-6xl">Have a role or workflow to discuss?</h2><p className="mt-5 max-w-xl text-sm leading-6">Based in Israel | Available for Remote, Hybrid, or B2B Contract Roles.</p><a href="mailto:contact@naveensharma.net" className="mt-3 inline-flex break-all font-semibold underline underline-offset-4">contact@naveensharma.net</a></div><div className="flex flex-col items-start gap-3"><a href="mailto:contact@naveensharma.net" className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Get in touch <ArrowRight size={17}/></a><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#172321]/30 px-5 py-3 text-sm font-bold">Explore Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></div></section>
       </main>
       <EllaChat />
       <footer className="portfolio-footer bg-[#172321] pt-7 text-sm text-white/75"><div className="portfolio-frame flex flex-col items-start gap-4"><span>© {new Date().getFullYear()} Naveen Sharma</span><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 font-bold text-[#c5f16b] hover:bg-white/10">Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></footer>
