@@ -257,6 +257,11 @@ seat_count: 25`}</pre>
                     <a href="https://github.com/naveensharmatech" target="_blank" rel="noreferrer" className="flex min-h-12 min-w-0 items-center justify-center gap-2 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft"><Github size={16} className="shrink-0"/> GitHub</a>
                   </div>
                 </div>
+                <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Professional community">
+                  <a href="https://lounge.ai/@naveensharmatech" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label="Visit Naveen Sharma on AI Lounge">
+                    <img src="https://lounge.ai/api/badge/naveensharmatech" alt="Naveen Sharma on AI Lounge" height="28" loading="lazy" className="h-7 w-auto max-w-full" />
+                  </a>
+                </div>
                 <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Résumé links">
                   <div className="grid grid-cols-2 gap-3">
                     <a href="/cv.html" className="flex min-h-12 min-w-0 items-center justify-center gap-1 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft">English CV <ArrowUpRight size={15} className="shrink-0"/></a>
