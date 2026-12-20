@@ -137,7 +137,8 @@ export default function App() {
             <a href="/cv.html" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">English CV</a>
             <a lang="he" dir="rtl" href="/cv-he.html" onClick={closeMobileMenu} className="flex min-h-12 min-w-0 items-center justify-center rounded-lg bg-[#172321] px-2 py-3 text-center text-sm font-semibold text-white">קורות חיים</a>
           </div>
-        </nav>      </header>
+        </nav>
+      </header>
 
       <main id="main-content" tabIndex={-1}>
         <section aria-labelledby="hero-title" className="portfolio-frame grid gap-10 pb-20 pt-14 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,.85fr)] lg:items-center lg:gap-14">
@@ -286,6 +287,7 @@ seat_count: 25`}</pre>
         <section id="contact" tabIndex={-1} className="bg-[#c5f16b] py-16 text-slate-900 md:py-20"><div className="portfolio-frame flex flex-col justify-between gap-8 lg:flex-row lg:items-end"><div><p className="text-xs font-semibold uppercase tracking-[.22em]">Next step</p><h2 className="mt-4 max-w-2xl text-clamp-h2 font-semibold tracking-[-.04em] md:text-6xl">Have a role or workflow to discuss?</h2><p className="mt-5 max-w-xl text-sm leading-6">Based in Israel | Available for Remote, Hybrid, or B2B Contract Roles.</p><a href="mailto:contact@naveensharma.net" className="mt-3 inline-flex break-all font-semibold underline underline-offset-4">contact@naveensharma.net</a></div><div className="flex flex-col items-start gap-3"><a href="mailto:contact@naveensharma.net" className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full bg-[#172321] px-6 py-4 text-sm font-semibold text-white hover:bg-[#30443e]">Get in touch <ArrowRight size={17}/></a><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#172321]/30 px-5 py-3 text-sm font-bold">Explore Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></div></section>
       </main>
       <EllaChat />
-      <footer className="portfolio-footer bg-[#172321] pt-7 text-sm text-white/75"><div className="portfolio-frame flex flex-col items-start gap-4"><span>© {new Date().getFullYear()} Naveen Sharma</span><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 font-bold text-[#c5f16b] hover:bg-white/10">Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></footer>    </div>
+      <footer className="portfolio-footer bg-[#172321] pt-7 text-sm text-white/75"><div className="portfolio-frame flex flex-col items-start gap-4"><span>© {new Date().getFullYear()} Naveen Sharma</span><a href="https://opility.com" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3 font-bold text-[#c5f16b] hover:bg-white/10">Opility — Business Services <ArrowUpRight size={18} aria-hidden="true"/></a></div></footer>
+    </div>
   );
 }
