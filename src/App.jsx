@@ -250,17 +250,27 @@ seat_count: 25`}</pre>
               <h2 id="about-title" className="max-w-3xl text-3xl font-semibold leading-tight tracking-[-.04em] md:text-5xl">Technology has always made me curious. AI has given that curiosity a new way to build.</h2>
               <p className="mt-6 max-w-3xl text-base leading-8 text-[#52615c]">I bring nearly four years of hands-on healthcare SaaS implementation experience, translating client requirements into configured intake workflows, data mappings, document generation, eSignature routing and tested handoffs. I work across operational teams and technical stakeholders to make systems usable, consistent and easier to support.</p>
               <p className="mt-5 max-w-3xl text-base leading-8 text-[#52615c]">Alongside that experience, I build and document workflow automation and data-extraction projects using Make, Zapier, n8n, HubSpot and Apify. Opility is my independent consulting and project brand; my professional focus is hands-on contribution to a SaaS, operations or automation team, or a clearly scoped B2B engagement.</p>
-              <div className="mt-8 grid w-full max-w-md gap-3">
+              <div className="mt-8 w-full max-w-2xl space-y-4">
+                <section className="rounded-3xl border border-ink/10 bg-surface p-6 text-center sm:p-8" aria-labelledby="ai-lounge-title">
+                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#172321] text-[#c5f16b]">
+                    <Code2 size={25} aria-hidden="true"/>
+                  </div>
+                  <p className="mt-4 text-xs font-semibold uppercase tracking-[.2em] text-[#5c6d65]">AI builder community</p>
+                  <h3 id="ai-lounge-title" className="mt-2 text-2xl font-semibold tracking-tight">AI Lounge</h3>
+                  <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-[#52615c]">A community for AI builders, founders and curious minds to share projects, exchange ideas, discover what others are building and make meaningful connections.</p>
+                  <div className="mt-5 flex flex-wrap items-center justify-center gap-2" aria-label="Community themes">
+                    {["Connect","Build","Learn","Collaborate"].map(item => <span key={item} className="rounded-full border border-ink/10 bg-white px-3 py-1.5 text-xs font-semibold text-[#52615c]">{item}</span>)}
+                  </div>
+                  <a href="https://lounge.ai/@naveensharmatech" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#172321] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#30443e] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label="Visit Naveen Sharma's AI Lounge community profile">
+                    Explore my AI Lounge profile <ArrowUpRight size={16} aria-hidden="true"/>
+                  </a>
+                  <p className="mt-3 text-xs text-[#5c6d65]">@naveensharmatech · AI Lounge member</p>
+                </section>
                 <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Social links">
                   <div className="grid grid-cols-2 gap-3">
                     <a href="https://www.linkedin.com/in/naveensharmatech" target="_blank" rel="noreferrer" className="flex min-h-12 min-w-0 items-center justify-center gap-2 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft"><Linkedin size={16} className="shrink-0"/> LinkedIn</a>
                     <a href="https://github.com/naveensharmatech" target="_blank" rel="noreferrer" className="flex min-h-12 min-w-0 items-center justify-center gap-2 rounded-full border border-ink/20 px-2 py-3 text-sm font-semibold hover:bg-soft"><Github size={16} className="shrink-0"/> GitHub</a>
                   </div>
-                </div>
-                <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Professional community">
-                  <a href="https://lounge.ai/@naveensharmatech" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current" aria-label="Visit Naveen Sharma on AI Lounge">
-                    <img src="https://lounge.ai/api/badge/naveensharmatech" alt="Naveen Sharma on AI Lounge" height="28" loading="lazy" className="h-7 w-auto max-w-full" />
-                  </a>
                 </div>
                 <div className="rounded-2xl border border-ink/10 bg-surface p-4" role="group" aria-label="Résumé links">
                   <div className="grid grid-cols-2 gap-3">
@@ -281,4 +291,3 @@ seat_count: 25`}</pre>
     </div>
   );
 }
-
