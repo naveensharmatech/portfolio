@@ -1,5 +1,7 @@
 ![Naveen Sharma — AI Automation & Integration Engineer](docs/assets/banner.svg)
 
+![Workflow automation in motion](docs/assets/workflow-motion.gif)
+
 <div align="center">
 
 # Naveen Sharma — Portfolio
