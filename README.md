@@ -1,4 +1,4 @@
-![Naveen Sharma — AI Workflow Automation Specialist](docs/assets/banner.svg)
+![Naveen Sharma — AI Automation & Integration Engineer](docs/assets/banner.svg)
 
 <div align="center">
 
@@ -22,9 +22,15 @@
 
 ## About
 
-I'm **Naveen Sharma**, an **AI Workflow Automation Specialist** and founder of [Opility](https://opility.com/). This repository contains my personal portfolio site — the projects, interactive demonstrations, qualifications, and story behind my work in AI automation and SaaS implementation.
+I'm **Naveen Sharma**, an **AI Automation & Integration Engineer | SaaS Implementation Specialist**, and founder of [Opility](https://opility.com/). I am also open to suitable full-time roles in AI automation, integration, and SaaS implementation — both are true: Opility is a founder-led venture being built progressively. This repository contains my personal portfolio site — the projects, interactive demonstrations, qualifications, and story behind my work in AI automation and SaaS implementation.
 
 Every project on the site is labelled by its actual status: live, demonstration, reference code, or concept. Figures quoted for projects such as the [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) are **reported figures, not independently audited** — the README and the site use that same wording so the two never drift apart.
+
+## Background in brief
+
+- **Shivam Institute** — franchisee owner, Aug 2012–Sep 2015; early business ownership and operations (the site's institute demo is illustrative, not production proof).
+- **Bolt Healthcare** — SaaS Implementation Specialist & Workflow QA, Aug 2022–May 2026 (contract, remote): configured workflows inside their platform; employment experience, not an Opility client.
+- **Education** — BCA, Amity University Online, Cloud & Security, CGPA 7.62/10, First Division (2022–2025).
 
 ## Highlights
 
