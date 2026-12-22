@@ -45,15 +45,32 @@ function getKnowledgeBaseResponse(query) {
   return 'My AI connection is unavailable right now, so I can only use the saved knowledge. Please try again for a broader answer. For learning resources, start with https://academy.make.com/ or https://docs.n8n.io/learning-paths .';
 }
 
+
+// Best-effort per-isolate rate limit (layer 1). Cloudflare dashboard rate-limiting
+// rules remain the authoritative, distributed control — see PR description.
+const rateHits = new Map();
+const RATE_LIMIT = 20; // requests per minute per IP
+function isRateLimited(request) {
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  const now = Date.now();
+  const entry = rateHits.get(ip);
+  if (!entry || now > entry.reset) { rateHits.set(ip, { count: 1, reset: now + 60000 }); return false; }
+  entry.count += 1;
+  return entry.count > RATE_LIMIT;
+}
+
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }
 });
 
-export async function onRequestGet({ env }) {
-  return json({ status: 'Ella is live', identity: ELLA_IDENTITY, knowledge_updated: '2026-11-30', ai_configured: Boolean(env?.GROQ_API_KEY), search_configured: Boolean(env?.GROQ_API_KEY), model: 'openai/gpt-oss-20b' });
+export async function onRequestGet() {
+  return json({ status: 'ok' });
 }
 
 export async function onRequestPost({ request, env }) {
+  if (request.headers.get('Origin') !== new URL(request.url).origin) return json({ error: 'Please use the chat on naveensharma.net.' }, 403);
+  if (isRateLimited(request)) return json({ error: 'Too many messages. Please wait a minute and try again.' }, 429);
+  if (Number(request.headers.get('Content-Length') || 0) > 20000) return json({ error: 'Please send a shorter message.' }, 413);
   let messages;
   try {
     const body = await request.json();

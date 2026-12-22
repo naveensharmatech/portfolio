@@ -1,150 +1,108 @@
-[![Naveen Sharma — practical AI solutions](docs/assets/portfolio-banner.svg)](https://naveensharma.net/)
+![Naveen Sharma — AI Automation & Integration Engineer](docs/assets/banner.svg)
+
+![Workflow automation in motion](docs/assets/workflow-motion.gif)
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/profile-canva.png" alt="Naveen Sharma" width="110" />
+# Naveen Sharma — Portfolio
 
-# Naveen Sharma
+**The source for [naveensharma.net](https://naveensharma.net/): practical AI automation, SaaS implementation, and workflow systems, presented with honest status labels.**
 
-### Turning curiosity into practical AI solutions.
+[![Live site](https://img.shields.io/badge/live-naveensharma.net-172321?style=for-the-badge&labelColor=a7d94f)](https://naveensharma.net/)
+[![Opility](https://img.shields.io/badge/Opility-opility.com-172321?style=for-the-badge&labelColor=a7d94f)](https://opility.com/)
 
-**AI Automation & Integration Expert | SaaS Implementation Specialist | Optimizing Enterprise Operations**
+![React 18](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=black)
+![Vite 8](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)
+![Playwright + axe](https://img.shields.io/badge/CI-Playwright_%2B_axe-2ead33?logo=playwright&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-enabled-025e8c?logo=dependabot&logoColor=white)
+![Last commit](https://img.shields.io/github/last-commit/naveensharmatech/portfolio?color=a7d94f)
 
-[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-naveensharma.net-172321?style=for-the-badge)](https://naveensharma.net/)
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveensharmatech/)
-[![Opility](https://img.shields.io/badge/Opility-Build_%E2%80%A2_Automate_%E2%80%A2_Grow-A7D94F?style=for-the-badge&labelColor=172321)](https://opility.com/)
-
-[Projects](https://naveensharma.net/#projects) · [Tools](https://naveensharma.net/#tools) · [Qualifications](https://naveensharma.net/#qualifications) · [My story](https://naveensharma.net/#about) · [Contact](https://naveensharma.net/#contact)
+[Live site](https://naveensharma.net/) · [Projects](https://naveensharma.net/#projects) · [Contact](https://naveensharma.net/#contact) · [Opility](https://opility.com/)
 
 </div>
 
-This repository contains the source for **[naveensharma.net](https://naveensharma.net/)**—my personal portfolio, practical demonstrations and Ella assistant. Its presentation follows the current website’s AI automation and integration direction.
+## About
 
-## 👋 What I build
+I'm **Naveen Sharma**, an **AI Automation & Integration Engineer | SaaS Implementation Specialist**, and founder of [Opility](https://opility.com/). I am also open to suitable full-time roles in AI automation, integration, and SaaS implementation — both are true: Opility is a founder-led venture being built progressively. This repository contains my personal portfolio site — the projects, interactive demonstrations, qualifications, and story behind my work in AI automation and SaaS implementation.
 
-I build practical no-code workflows, AI assistants, chatbots, AI-assisted websites and small applications. My focus is understanding a process, connecting the right systems, mapping data and checking that the result works.
+Every project on the site is labelled by its actual status: live, demonstration, reference code, or concept. Figures quoted for projects such as the [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) are **reported figures, not independently audited** — the README and the site use that same wording so the two never drift apart.
 
-Technology has always made me curious. I managed a computer-training franchise and its technical operations before working in healthcare SaaS implementation. AI and no-code tools have opened a new way for me to turn that experience into useful solutions.
+## Background in brief
 
-I contribute requirements, workflow logic, configuration, design decisions, troubleshooting and validation. AI tools help me write and refine code.
+- **Shivam Institute** — franchisee owner, Aug 2012–Sep 2015; early business ownership and operations (the site's institute demo is illustrative, not production proof).
+- **Bolt Healthcare** — SaaS Implementation Specialist & Workflow QA, Aug 2022–May 2026 (contract, remote): configured workflows inside their platform; employment experience, not an Opility client.
+- **Education** — BCA, Amity University Online, Cloud & Security, CGPA 7.62/10, First Division (2022–2025).
 
-![Animated workflow from input through AI logic, routing and human review](docs/assets/workflow-motion.gif)
+## Highlights
 
-<sub>Conceptual workflow illustration. The live site provides hover depth, animated controls and reduced-motion support.</sub>
+- **Ella, the site assistant** — a personal assistant embedded in the portfolio (live AI responses depend on provider configuration).
+- **Interactive, sample-data demonstrations** — including intake/mapping workbench flows with conditional fields and validation, clearly marked as demonstrations.
+- **Accessibility checked in CI** — Playwright acceptance tests with axe-core accessibility checks.
+- **Content hygiene checks** — a `check:content` script guards published content, alongside ESLint.
+- **Dependency hygiene** — Dependabot keeps packages current.
+- **Reduced-motion support** and readable, dimensional design in the site's green identity.
 
-## 🧩 Projects you can inspect
+## Architecture
 
-| Explore | What you’ll find | Status |
-| --- | --- | --- |
-| [Personal portfolio & Ella](https://naveensharma.net/) | This React website, interactive demonstrations and Ella, my personal site assistant | Website available; live AI depends on provider configuration |
-| [Intake & Mapping Workbench](https://naveensharma.net/intake-builder-demo) | Sample-data forms, conditional fields, validation, signatures and mapped document output | Interactive demonstration |
-| [Customer Inquiry Router](https://github.com/naveensharmatech/customer-inquiry-router-zapier) | Gmail intake, filtering, structured classification logic, priority routing and HubSpot/email actions | Architecture and source walkthrough; quantified impact pending baseline measurement |
-| [Opility](https://opility.com/) | Independent consulting and project brand for practical AI, automation and digital solutions | Independent brand; separate from employment history |
-| [Array Data Transformer](https://github.com/naveensharmatech/iterative-array-data-transformer) | Data normalization, validation, duplicate checks and structured output routing | Independent workflow project |
-
-The site documents B2B and Shopify extraction projects, SaaS onboarding architecture, interactive sample-data demonstrations and verified employment experience.
-
-## 🤖 Ella — my personal site assistant
-
-Ella helps visitors explore my professional experience, projects, capabilities and qualifications, and discuss AI, automation and related questions. The React interface calls a Cloudflare Pages Function. The server uses relevant public site knowledge and a configured AI provider; if that connection is unavailable, it returns a clearly labelled saved-knowledge answer.
-
-Ella is part of this codebase, not a separate repository. The assistant on Opility uses its own business context.
-
-## 🛠️ Tools behind the work
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/zapier.svg" alt="Zapier" title="Zapier" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/make-color.svg" alt="Make" title="Make" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/n8n.svg" alt="n8n" title="n8n" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/hubspot.svg" alt="HubSpot" title="HubSpot" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/openai.svg" alt="OpenAI" title="OpenAI" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/claude.svg" alt="Claude" title="Claude" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/google-gemini.svg" alt="Gemini" title="Gemini" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/google-aistudio.svg" alt="Google AI Studio" title="Google AI Studio" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/postman.svg" alt="Postman" title="Postman" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/github.svg" alt="GitHub" title="GitHub" width="38" height="38" />
-  <img src="https://raw.githubusercontent.com/naveensharmatech/portfolio/main/public/tool-logos/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="38" height="38" />
-</p>
-
-| Area | Tools and focus |
-| --- | --- |
-| Workflow automation | Zapier, Make, n8n; triggers, branching, routing and handoffs |
-| AI-assisted building | ChatGPT/Codex, Claude, Gemini and Google AI Studio |
-| Integration work | REST APIs, webhooks, JSON, field mapping, HubSpot and Postman |
-| Websites and delivery | React, Vite, GitHub and Cloudflare Pages |
-| Continuing development | Make, n8n, CRM platforms, assistants, agents and API testing |
-
-The portfolio focuses on practical workflow implementation, SaaS configuration, API integration and QA. Tool familiarity is presented by category; no unsupported proficiency claims are made.
-
-## ✨ Inside the current website
-
-- Responsive layouts, system light/dark preferences and keyboard navigation.
-- Green dimensional navigation, icons, card hover motion and reduced-motion alternatives.
-- Standalone demonstrations and certificate pages using the shared portfolio theme.
-- Project descriptions with links to source code, demonstrations and supporting documents.
-- Interactive sample-data workbenches for forms, field mapping and document workflows.
-- Experience, qualifications, certificate evidence, résumé links and my personal story.
-- Recruiter-focused project case studies with architecture and evidence links.
-- Ella’s chat interface, server-side handler and public knowledge source.
-
-## 🗂️ Where the current code lives
-
-| Path | Purpose |
-| --- | --- |
-| [src/App.jsx](src/App.jsx) | Main page, current headline, sections, projects and experience |
-| [src/RestoredContent.jsx](src/RestoredContent.jsx) | Ella interface and shared story/approach components |
-| [src/index.css](src/index.css) | Website styling and theme rules |
-| [functions/api/chat.js](functions/api/chat.js) | Ella’s server-side request handler and fallback |
-| [data/ella-knowledge.js](data/ella-knowledge.js) | Public knowledge used by Ella |
-| [public/](public/) | Active images, tool logos, demonstrations and public documents |
-| [public/portfolio-theme.css](public/portfolio-theme.css) | Green styling, readable type and reduced-motion support for standalone pages |
-| [docs/CUSTOMIZATION.md](docs/CUSTOMIZATION.md) | How to update content, Ella, CV files and visuals together |
-| [tests/](tests/) | Chat-handler tests and browser acceptance scenarios |
-
-The README describes the application; it does not generate the website. An older README or release note does not mean the site’s current code is missing.
-
-## 🚀 Run locally
-
-Use **Node.js 22.13+** and npm.
-
-```bash
-npm ci
-npm run dev
+```mermaid
+flowchart LR
+    Visitor([Visitor]) --> Site[React 18 + Vite 8<br/>Tailwind CSS 4]
+    Site --> Ella[Ella assistant UI]
+    Ella --> Fn[functions/<br/>serverless endpoints]
+    Fn --> Provider[AI provider<br/>when configured]
+    Site --> Demos[Sample-data<br/>demonstrations]
+    CI[GitHub Actions] --> Tests[Playwright + axe<br/>acceptance tests]
+    CI --> Lint[ESLint + content checks]
+    Dependabot --> CI
 ```
 
-Build and check:
+## Quick start
 
 ```bash
-npm run lint
-npm run build
-npm run test:chat
-npm run check:content
-npx playwright install chromium
-npm run test:acceptance
+git clone https://github.com/naveensharmatech/portfolio.git
+cd portfolio
+npm install
+npm run dev        # local development (Vite)
 ```
 
-`npm run preview` serves the static build from `dist/`. It does not run Cloudflare Pages Functions. See the [deployment guide](docs/DEPLOYMENT.md) to test Ella’s endpoint in a Pages-compatible environment. Live AI requires the server-side `GROQ_API_KEY`; never place it in browser code or a `VITE_*` variable.
+Other scripts defined in `package.json`:
 
-Test files and past passing runs are not a guarantee that every current integration or device has been verified. See [validation coverage](MOBILE_OPTIMIZATION.md). The [October release record](DEPLOYMENT_COMPLETED.md) is historical evidence for its named commit, not the current deployment status.
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Production build (Vite) |
+| `npm run preview` | Preview the production build |
+| `npm run test:acceptance` | Playwright acceptance tests (incl. axe accessibility checks) |
+| `npm run test:chat` | Node test suite for the chat logic |
+| `npm run check:content` | Content consistency checks |
+| `npm run lint` | ESLint |
 
-## 🎓 Education & credentials
+## Tech stack
 
-My paid SaaS work involved healthcare intake configuration, conditional forms, JSON/data mapping, document generation, eSignature routing and workflow validation. That experience supports my current automation direction.
+| Layer | Choice |
+| --- | --- |
+| UI | React 18, Lucide icons |
+| Build | Vite 8 |
+| Styling | Tailwind CSS 4 (PostCSS) |
+| Testing | Playwright, axe-core, Node test runner |
+| Quality | ESLint, content checks, Dependabot |
 
-Completed credentials: **Zapier AI Builder · Zapier MCP · Zapier Account Admin Essentials · Atlassian JSM Fundamentals with AI · QA Manual & Automation**. Education: **BCA, Amity University Online**. [Explore qualifications](https://naveensharma.net/#qualifications).
+## Status
 
-## 📬 Let’s connect
+The site is live at [naveensharma.net](https://naveensharma.net/) and actively maintained. Demonstration features are labelled as such on the site; live AI behaviour depends on provider configuration. Project impact figures are reported, not audited.
 
-Open to AI/workflow automation, implementation and integration opportunities, remote work that can hire in Israel, and freelance projects.
+## Contributing
 
-[Contact Naveen](https://naveensharma.net/#contact) · [LinkedIn](https://www.linkedin.com/in/naveensharmatech/) · [Business enquiries](https://opility.com/contact)
+See [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: see [SECURITY.md](SECURITY.md). Please don't disturb the CI configuration without discussion — the Playwright/axe checks are the site's safety net.
 
-For maintenance changes, see [Contributing](CONTRIBUTING.md). For private security reports, see the [security policy](SECURITY.md).
+## License
 
-## Visuals and maintenance
+No license is asserted in this README; see the repository for any license file. The content, branding, and personal material are Naveen Sharma's.
 
-The banner and animated workflow are repository-hosted assets. GitHub displays image animation; website CSS/JavaScript and interactive 3D run on the actual site. All essential information remains available as text.
+---
 
-Use the [customization guide](docs/CUSTOMIZATION.md) for the exact source files. Update public biography in the site, Ella and both résumé formats together. Original academic documents and certificates remain original evidence. Historical release notes apply only to their named commits.
+<div align="center">
 
-Superseded demo implementations and unused imagery are removed from this repository; Git commit history retains prior revisions. Only active public assets are included in new deployments.
+**[naveensharma.net](https://naveensharma.net/)** · **[opility.com](https://opility.com/)** · [GitHub profile](https://github.com/naveensharmatech)
+
+</div>

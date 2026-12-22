@@ -34,12 +34,12 @@ for(const path of ['src/App.jsx','data/ella-knowledge.js','docs/career/experienc
  assert(!/SaaS Implementation Specialist &(?:amp;)? Workflow QA/.test(text), `${path}: implementation is the primary title.`);
  assert(!text.includes('500+ dynamic forms'),`${path}: unverified metric returned.`);
 }
-assert(handler.includes("knowledge_updated: '2026-11-30'"));
+assert(handler.includes("status: 'ok'") && !handler.includes('knowledge_updated') && !handler.includes('ai_configured'), 'Chat GET must not disclose knowledge or AI configuration.');
 for(const path of walk('public').filter(p=>p.endsWith('.html'))) assert(read(path).includes('/portfolio-theme.css'),`${path}: shared theme missing.`);
 for(const path of ['public/cv.html','public/cv-he.html']) assert(!/Franchise Owner &amp; Trainer|בעל סניף בזכיינות ומדריך/.test(read(path)),`${path}: old title.`);
-assert(read('README.md').includes('docs/assets/portfolio-banner.svg'));
+assert(read('README.md').includes('docs/assets/banner.svg'));
 assert(read('README.md').includes('docs/assets/workflow-motion.gif'));
-for(const path of ['docs/assets/portfolio-banner.svg','docs/assets/workflow-motion.gif']) assert(existsSync(resolve(root,path)));
+for(const path of ['docs/assets/banner.svg','docs/assets/workflow-motion.gif']) assert(existsSync(resolve(root,path)));
 // Resolve current literal public links, including Cloudflare's extensionless HTML routes.
 for(const path of [...walk('src'),...walk('public')].filter(p=>/\.(jsx|js|html|css)$/.test(p))) {
  for(const match of read(path).matchAll(/(?:href|src|logo|demoHref)\s*[:=]\s*["'](\/[^"'<>\n]+)["']/g)) {
