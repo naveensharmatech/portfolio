@@ -34,6 +34,12 @@ Projects on the site include live work, interactive demonstrations with sample d
 - **Bolt Healthcare** — SaaS Implementation Specialist & Workflow QA, Aug 2022–May 2026 (contract, remote): configured workflows inside their platform.
 - **Education** — BCA, Amity University Online, Cloud & Security, CGPA 7.62/10, First Division (2022–2025).
 
+## Education and professional development
+
+Completed learning includes Zapier Academy paths (AI Builder, MCP and Account Admin Essentials), JSM Fundamentals with AI (Atlassian), QA Manual & Automation (Smart College / Great Learning Academy), and the be10x Certificate of Mastery for the AI Agents & Autonomous Systems crash course. Make Academy Foundation and Advanced training is in progress. Additional self-directed learning spans HubSpot Academy, Postman Academy, OpenAI Academy, Anthropic Academy and Microsoft Learn.
+
+[View qualifications and certificate evidence](https://naveensharma.net/#qualifications) · [View the AI Agents certificate](https://naveensharma.net/certifications.html?group=ai-agents)
+
 ## Highlights
 
 - **Ella, the site assistant** — an AI assistant embedded in the portfolio that answers questions about Naveen's work.
