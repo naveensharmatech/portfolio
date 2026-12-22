@@ -220,7 +220,7 @@ export const ELLA_KNOWLEDGE = [
       "zapier",
       "certificate"
     ],
-    "text": "Certifications: Zapier Academy — AI Builder, MCP and Account Admin Essentials (completed); QA Manual & Automation (Smart College and Great Learning Academy; completed); JSM Fundamentals with AI (Atlassian; completed). Education: Bachelor of Computer Applications, Amity University Online, CGPA 7.62/10, First Division."
+    "text": "Certifications & completed training: Zapier Academy — AI Builder, MCP and Account Admin Essentials; QA Manual & Automation (Smart College and Great Learning Academy); JSM Fundamentals with AI (Atlassian); Certificate of Mastery — Crash Course: AI Agents & Autonomous Systems (be10x; 8 November 2026). Education: Bachelor of Computer Applications, Amity University Online, Cloud & Security, CGPA 7.62/10, First Division. Make Academy Foundation and Advanced training is in progress."
   },
   {
     "keywords": [

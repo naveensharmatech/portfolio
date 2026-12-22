@@ -15,13 +15,19 @@ const skillGroups = [
 ];
 
 const qualifications = [
-  { category: "Certifications", items: [
+  { category: "Certifications & Completed Training", items: [
     { title: "Zapier Academy — AI Builder, MCP & Account Admin Essentials", organization: "Zapier · Completed", status: "Completed" },
     { title: "JSM Fundamentals with AI", organization: "Atlassian · Completed", status: "Completed", certificateGroup: "jira", certificateLabel: "View Atlassian credentials" },
     { title: "QA Manual & Automation", organization: "Smart College · Great Learning Academy", status: "Completed", certificateGroup: "qa", certificateLabel: "View QA certificates" },
+    { title: "AI Agents & Autonomous Systems", organization: "be10x · Certificate of Mastery · 8 November 2026", status: "Completed", certificateGroup: "ai-agents", certificateLabel: "View Certificate of Mastery" },
   ]},
   { category: "Education", items: [
-    { title: "Bachelor of Computer Applications (BCA)", organization: "Amity University Online · CGPA 7.62/10 · First Division", status: "Completed" },
+    { title: "Bachelor of Computer Applications (BCA)", organization: "Amity University Online · Cloud & Security · CGPA 7.62/10 · First Division", status: "Completed" },
+  ]},
+  { category: "Ongoing Professional Development", items: [
+    { title: "Foundation & Advanced training", organization: "Make Academy", status: "In progress" },
+    { title: "Workflow automation, CRM & API testing", organization: "HubSpot Academy · Postman Academy", status: "Self-directed learning" },
+    { title: "AI tools & development", organization: "OpenAI Academy · Anthropic Academy · Microsoft Learn", status: "Self-directed learning" },
   ]},
 ];
 
@@ -187,6 +193,17 @@ export default function App() {
         <section id="projects" tabIndex={-1} className="portfolio-frame py-16 md:py-32">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6"><div><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Selected work</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Production case studies</h2></div><p className="max-w-md text-sm leading-6 text-[#52615c]">Business problem, system architecture, reliability considerations and available proof—without relying on a live paid automation account.</p><a href="#demos" className="inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-[#c5f16b]">Explore sample demos <ArrowDown size={16}/></a></div>
           <div className="grid gap-5">{projects.map(project => <article key={project.number} className="rounded-3xl border border-ink/10 bg-surface p-6 md:p-8"><div className="flex flex-wrap items-start justify-between gap-3"><div><p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">{project.type}</p><h3 className="mt-2 text-2xl font-semibold">{project.title}</h3></div><span className="text-sm font-semibold text-subtle">CASE {project.number}</span></div><div className="mt-6 grid gap-5 lg:grid-cols-2"><div><h4 className="text-sm font-semibold">Business problem</h4><p className="mt-2 text-sm leading-6 text-muted">{project.problem}</p><h4 className="mt-5 text-sm font-semibold">System architecture</h4><p className="mt-2 rounded-xl bg-soft p-4 text-sm leading-7 text-ink">{project.architecture}</p><div className="mt-4 flex flex-wrap gap-2">{project.stack.map(item => <span key={item} className="rounded-full bg-soft px-3 py-1 text-xs text-muted">{item}</span>)}</div></div><div><h4 className="text-sm font-semibold">Reliability &amp; edge cases</h4><p className="mt-2 text-sm leading-6 text-muted">{project.reliability}</p><h4 className="mt-5 text-sm font-semibold">Operational impact</h4><p className="mt-2 text-sm leading-6 text-muted">{project.impact}</p><div className="mt-5 rounded-2xl border border-dashed border-ink/20 bg-canvas p-4"><p className="text-xs font-semibold uppercase tracking-wide text-subtle">Visual proof</p><p className="mt-1 text-sm text-muted">{project.proof}</p><a href={project.proofHref} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4">Inspect architecture / evidence <ArrowUpRight size={15}/></a></div></div></div><a href={project.href} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#172321] px-5 py-3 text-sm font-semibold text-white">{project.linkLabel} <ArrowUpRight size={16}/></a></article>)}</div>
+          <section id="make-lead-intake-qa" className="mt-8 scroll-mt-24 space-y-4 rounded-3xl border border-ink/10 bg-surface p-6 md:p-8" aria-labelledby="make-lead-intake-title">
+            <p className="text-xs font-semibold uppercase tracking-[.14em] text-subtle">Make · Workflow QA · Tested 8 December 2026</p>
+            <h3 id="make-lead-intake-title" className="text-2xl font-semibold">Lead intake that handles repeat submissions</h3>
+            <p className="max-w-3xl text-sm leading-6 text-muted">I replaced a disabled intake webhook and disconnected Google Sheets steps with a Make Data Store workflow. It normalizes email case and spacing, stores a key only once, and routes rows without email separately instead of dropping the batch.</p>
+            <ul className="grid gap-3 text-sm leading-6 text-muted md:grid-cols-3">
+              <li className="rounded-xl bg-soft p-4"><strong className="block">Mixed batch</strong> One new key saved, one differently formatted duplicate skipped, and one missing-email row routed separately.</li>
+              <li className="rounded-xl bg-soft p-4"><strong className="block">Replay test</strong> Resending the accepted address took the duplicate route and wrote no second key.</li>
+              <li className="rounded-xl bg-soft p-4"><strong className="block">Separate routing test</strong> A second Make workflow routed 49 seats to SMB and 50 seats to Enterprise, once per request.</li>
+            </ul>
+            <p className="text-sm leading-6 text-muted">These are recorded Make runs with synthetic leads. The demo does not write to HubSpot, send email or stay open to public submissions.</p>
+          </section>
           <section id="make-scenario-evidence" className="mt-8 space-y-5 rounded-3xl border border-ink/10 bg-surface p-6" aria-labelledby="make-scenario-evidence-title">
   <h3 id="make-scenario-evidence-title">Make Workflow Blueprint &amp; Verified Execution Results</h3>
   <p className="text-sm leading-6 text-muted">Original Make.com workflow configuration and independently verified execution data. The blueprint establishes the module design; the execution record verifies the JSON transformation.</p>
@@ -224,7 +241,7 @@ seat_count: 25`}</pre>
         </section>
 
         <section id="qualifications" tabIndex={-1} className="portfolio-frame py-16 md:py-28">
-          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Relevant credentials & education</h2></div>
+          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Education &amp; Professional Development</h2></div>
           <div className="grid gap-5 md:grid-cols-3">
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
               <h3 className="mb-5 text-lg font-semibold">{category}</h3>
