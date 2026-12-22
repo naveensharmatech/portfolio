@@ -15,13 +15,19 @@ const skillGroups = [
 ];
 
 const qualifications = [
-  { category: "Certifications", items: [
+  { category: "Certifications & Completed Training", items: [
     { title: "Zapier Academy — AI Builder, MCP & Account Admin Essentials", organization: "Zapier · Completed", status: "Completed" },
     { title: "JSM Fundamentals with AI", organization: "Atlassian · Completed", status: "Completed", certificateGroup: "jira", certificateLabel: "View Atlassian credentials" },
     { title: "QA Manual & Automation", organization: "Smart College · Great Learning Academy", status: "Completed", certificateGroup: "qa", certificateLabel: "View QA certificates" },
+    { title: "AI Agents & Autonomous Systems", organization: "be10x · Certificate of Mastery · 8 November 2026", status: "Completed", certificateGroup: "ai-agents", certificateLabel: "View Certificate of Mastery" },
   ]},
   { category: "Education", items: [
-    { title: "Bachelor of Computer Applications (BCA)", organization: "Amity University Online · CGPA 7.62/10 · First Division", status: "Completed" },
+    { title: "Bachelor of Computer Applications (BCA)", organization: "Amity University Online · Cloud & Security · CGPA 7.62/10 · First Division", status: "Completed" },
+  ]},
+  { category: "Ongoing Professional Development", items: [
+    { title: "Foundation & Advanced training", organization: "Make Academy", status: "In progress" },
+    { title: "Workflow automation, CRM & API testing", organization: "HubSpot Academy · Postman Academy", status: "Self-directed learning" },
+    { title: "AI tools & development", organization: "OpenAI Academy · Anthropic Academy · Microsoft Learn", status: "Self-directed learning" },
   ]},
 ];
 
@@ -224,7 +230,7 @@ seat_count: 25`}</pre>
         </section>
 
         <section id="qualifications" tabIndex={-1} className="portfolio-frame py-16 md:py-28">
-          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Relevant credentials & education</h2></div>
+          <div className="mb-12"><p className="text-xs font-semibold uppercase tracking-[.22em] text-[#5c6d65]">Qualifications</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.04em]">Education &amp; Professional Development</h2></div>
           <div className="grid gap-5 md:grid-cols-3">
             {qualifications.map(({ category, items }) => <article key={category} className="rounded-3xl border border-[#172321]/10 bg-white p-6 md:p-7">
               <h3 className="mb-5 text-lg font-semibold">{category}</h3>
